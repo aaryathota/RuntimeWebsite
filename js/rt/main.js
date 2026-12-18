@@ -32,6 +32,7 @@ if (gsapReady()) {
   if (!reduced()) {
     initPageHero();
     initReveals();
+    initCountUp();
     initMagnetic();
     initTilt();
     initFooterWord();
@@ -46,6 +47,9 @@ if (gsapReady()) {
   }
 } else {
   document.querySelectorAll('[data-reveal]').forEach(el => el.classList.add('is-in'));
+}
+if (document.querySelector('[data-case-dir]')) {
+  try { (await import('./cases.js')).initCaseDir(); } catch (e) { console.error(e); }
 }
 html.classList.add('is-ready');
 window.dispatchEvent(new CustomEvent('rt:ready'));
@@ -238,7 +242,7 @@ function initReveals() {
   document.querySelectorAll('.grid, .steps, .ticks, .facts, .stack, .cases, .timeline, .kv, .creds').forEach(list => {
     const kids = [...list.children].filter(k => !k.matches('template'));
     if (!kids.length) return;
-    gsap.from(kids, { y: 50, opacity: 0, duration: M.dur.l, ease: M.ease, stagger: M.stagger.item, scrollTrigger: { trigger: list, start: 'top 85%', once: true } });
+    gsap.from(kids, { y: 28, opacity: 0, duration: M.dur.l, ease: M.ease, stagger: M.stagger.item, scrollTrigger: { trigger: list, start: 'top 85%', once: true } });
   });
   document.querySelectorAll('.faq').forEach((f, i) => {
     gsap.from(f, { y: 30, opacity: 0, duration: M.dur.m, ease: M.ease, scrollTrigger: { trigger: f, start: 'top 92%', once: true } });
@@ -391,6 +395,7 @@ function initTileLight() {
 /* Cursor: a small ring that trails the pointer and grows over interactive things */
 function initCursor() {
   if (!matchMedia('(hover:hover) and (pointer:fine)').matches) return;
+  if (!document.body.classList.contains('home') && !/^\/(work|portfolio)\//.test(location.pathname)) return;
   const { gsap } = window;
   const c = document.createElement('div');
   c.className = 'cur';
@@ -403,7 +408,7 @@ function initCursor() {
   addEventListener('pointermove', e => { x(e.clientX); y(e.clientY); c.classList.add('is-on'); }, { passive: true });
   document.addEventListener('pointerleave', () => c.classList.remove('is-on'));
   document.addEventListener('pointerover', e => {
-    const card = e.target.closest('.portfolio-card__link, .pr__card, .cs__sheet');
+    const card = e.target.closest('.portfolio-card__link, .pr__card, .cs__sheet, .cs-card');
     const link = e.target.closest('a, button, summary, [role="button"], input, select, textarea, label');
     c.classList.toggle('is-view', !!card);
     c.classList.toggle('is-link', !card && !!link);
@@ -419,7 +424,7 @@ function initFlow() {
   const { gsap, ScrollTrigger } = window;
   const secs = [...document.querySelectorAll('main > section')];
   const mobile = innerWidth < 861;
-  const rad = mobile ? 26 : 56;
+  const rad = mobile ? 18 : 32;
   const bgOf = el => getComputedStyle(el).backgroundColor;
   for (let i = 1; i < secs.length; i++) {
     const prev = secs[i - 1], next = secs[i];
@@ -431,15 +436,15 @@ function initFlow() {
     next.classList.add('flow-next');
     const kids = [...prev.children].filter(k => k !== shade);
     const cfg = { trigger: next, start: 'top bottom', end: 'top top', scrub: true, invalidateOnRefresh: true };
-    gsap.fromTo(kids, { y: 0 }, { y: () => innerHeight * (mobile ? .08 : .16), ease: 'none', immediateRender: false, scrollTrigger: cfg });
-    gsap.fromTo(shade, { opacity: 0 }, { opacity: .5, ease: 'none', immediateRender: false, scrollTrigger: cfg });
+    gsap.fromTo(kids, { y: 0 }, { y: () => innerHeight * (mobile ? .04 : .07), ease: 'none', immediateRender: false, scrollTrigger: cfg });
+    gsap.fromTo(shade, { opacity: 0 }, { opacity: .28, ease: 'none', immediateRender: false, scrollTrigger: cfg });
     ScrollTrigger.create({
       trigger: next, start: 'top bottom', end: 'top 35%',
       onUpdate(self) {
         const q = 1 - self.progress;
         if (self.progress >= 1) { next.style.clipPath = ''; return; }
         document.body.style.backgroundColor = bgOf(prev);
-        next.style.clipPath = `inset(0 ${q * 2.2}% 0 ${q * 2.2}% round ${q * rad}px ${q * rad}px 0 0)`;
+        next.style.clipPath = `inset(0 ${q * 1.2}% 0 ${q * 1.2}% round ${q * rad}px ${q * rad}px 0 0)`;
       },
       onLeave() { next.style.clipPath = ''; },
       onLeaveBack() { next.style.clipPath = ''; }
@@ -447,40 +452,57 @@ function initFlow() {
   }
 }
 
-/* Smooth wheel scrolling (desktop pointers only). Eases the real window scroll on GSAP's ticker,
-   so pinning and every ScrollTrigger keep working; touch, keyboard and scrollbar stay native. */
-function initSmoothScroll() {
+/* Smooth wheel scrolling with Lenis (desktop pointers only; touch stays native and loads nothing).
+   Lenis rides on native scroll, so sticky, pinning, anchors and find-in-page keep working.
+   One driver: GSAP's ticker advances Lenis, and Lenis tells ScrollTrigger on every scroll. */
+async function initSmoothScroll() {
   if (!matchMedia('(hover:hover) and (pointer:fine)').matches) return;
+  let Lenis;
+  try { ({ default: Lenis } = await import('../vendor/lenis.mjs')); } catch (e) { return; }
+  const { gsap, ScrollTrigger } = window;
+  const lenis = new Lenis({ autoRaf: false, lerp: .12, allowNestedScroll: true, stopInertiaOnNavigate: true });
+  lenis.on('scroll', ScrollTrigger.update);
+  gsap.ticker.add(time => lenis.raf(time * 1000));
+  gsap.ticker.lagSmoothing(0);
+  // the full-screen menu locks the page: pause Lenis while it is open
+  let menuOpen = false;
+  new MutationObserver(() => {
+    const now = html.classList.contains('menu-open');
+    if (now === menuOpen) return; // ignore Lenis's own class changes on <html>
+    menuOpen = now;
+    now ? lenis.stop() : lenis.start();
+  }).observe(html, { attributes: true, attributeFilter: ['class'] });
+  addEventListener('popstate', () => lenis.reset?.());
+  window.rtLenis = lenis;
+}
+
+/* Count-up on key figures, adapted from React Bits CountUp (MIT + Commons Clause).
+   The real figure stays in the HTML for no-JS, reduced motion and screen readers; only plain
+   numbers count (years like 2010, "<1s" and "24/7" are left as written). */
+function initCountUp() {
   const { gsap } = window;
-  const root = document.documentElement;
-  let target = scrollY, current = scrollY, active = false;
-  const max = () => root.scrollHeight - innerHeight;
-  const locked = () => html.classList.contains('menu-open') || document.body.style.overflow === 'hidden';
-  const innerScroller = (el, dy) => {
-    for (; el && el !== document.body && el !== root; el = el.parentElement) {
-      if (el.scrollHeight <= el.clientHeight + 1) continue;
-      if (!/(auto|scroll)/.test(getComputedStyle(el).overflowY)) continue;
-      if (dy > 0 ? el.scrollTop + el.clientHeight < el.scrollHeight - 1 : el.scrollTop > 0) return true;
-    }
-    return false;
-  };
-  addEventListener('wheel', e => {
-    if (e.ctrlKey || e.defaultPrevented || locked()) return;
-    const dy = e.deltaY * (e.deltaMode === 1 ? 40 : e.deltaMode === 2 ? innerHeight : 1);
-    if (!dy || innerScroller(e.target, dy)) return;
-    e.preventDefault();
-    if (!active) target = current = scrollY;
-    target = Math.max(0, Math.min(max(), target + dy));
-    active = true;
-  }, { passive: false });
-  gsap.ticker.add(() => {
-    if (!active) return;
-    if (locked()) { active = false; return; }
-    const k = 1 - Math.pow(1 - .1, gsap.ticker.deltaRatio(60));
-    current += (target - current) * k;
-    if (Math.abs(target - current) < .4) { current = target; active = false; }
-    scrollTo(0, current);
+  document.querySelectorAll('.facts b').forEach(b => {
+    const node = b.firstChild;
+    if (!node || node.nodeType !== 3) return;
+    const text = node.textContent.trim();
+    const m = text.match(/^(\$?)(\d[\d,]*(?:\.\d+)?)([%M+]?)$/);
+    if (!m || (/^(19|20)\d\d$/.test(text))) return;
+    const [, pre, num, suf] = m;
+    const end = parseFloat(num.replace(/,/g, ''));
+    const dec = (num.split('.')[1] || '').length;
+    const fmt = v => pre + v.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: num.includes(',') }) + suf;
+    const live = document.createElement('span');
+    live.setAttribute('aria-hidden', 'true');
+    live.textContent = fmt(0);
+    const sr = document.createElement('span');
+    sr.className = 'sr-only';
+    sr.textContent = text;
+    node.replaceWith(sr, live);
+    const o = { v: 0 };
+    gsap.to(o, {
+      v: end, duration: Math.min(2.2, 1.2 + Math.log10(end + 1) * .25), ease: 'power3.out',
+      onUpdate: () => { live.textContent = fmt(dec ? o.v : Math.round(o.v)); },
+      scrollTrigger: { trigger: b, start: 'top 88%', once: true }
+    });
   });
-  // keyboard, scrollbar, anchor jumps: follow the native position
-  addEventListener('scroll', () => { if (!active) target = current = scrollY; }, { passive: true });
 }
