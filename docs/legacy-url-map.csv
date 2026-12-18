@@ -1,0 +1,83 @@
+legacy_url,page_name,found_via,inspection_status,proposed_new_url,redirect_recommendation,in_supplied_folder_structure,notes
+https://legacy.runtime-solutions.com/,Home,nav,B inspected,/,none (same path); also map www host,yes,Remove noindex before launch
+https://legacy.runtime-solutions.com/about/,About,nav,C inspected,/company/about/,301,yes,
+https://legacy.runtime-solutions.com/contact/,Contact,nav,D inspected,/contact/,none (same path),yes,Confirm form/phone/email manually
+https://legacy.runtime-solutions.com/faq,FAQs,nav,E fetch error,/insights/faqs/,301,no (needs tree addition),Verify the legacy URL loads
+https://legacy.runtime-solutions.com/blog,Blog index,nav,B inspected,/insights/,301,yes,Also map /blog/ and /blog/page/2/ to /5/
+https://legacy.runtime-solutions.com/brand-content-influencer-strategy/,"Brand, Content & Influencer Strategy",nav,B inspected,/services/brand-content/,301,yes,
+https://legacy.runtime-solutions.com/ui-ux-web-custom-tech-solutions/,"UI UX, Web & Custom Tech Solutions",nav,F,/services/ui-ux-web-tech/,301,yes,
+https://legacy.runtime-solutions.com/full-funnel-marketing/,Full-Funnel Marketing,nav,F,/services/digital-marketing/,301,yes,
+https://legacy.runtime-solutions.com/digital-strategy-consulting/,Digital Strategy & Consulting,nav,F,/services/digital-strategy/,301,yes,
+https://legacy.runtime-solutions.com/e-commerce-business-evolution/,E-Commerce & Business Evolution,nav,F,/services/ecommerce/,301,yes,
+https://legacy.runtime-solutions.com/ai-automation-technology/,"AI, Automation Tech",nav,F,/services/ai-automation/,301,yes,
+https://legacy.runtime-solutions.com/website-maintenance/,Website Maintenance,nav,F,/services/website-maintenance/,301,yes,
+https://legacy.runtime-solutions.com/ssl-certificates/,SSL Certificates,nav,F,/services/ssl-certificates/,301,yes,
+https://legacy.runtime-solutions.com/tours-travel-website-design-and-development/,Tours & Travel,nav,B inspected,/industries/travel/,301,yes,
+https://legacy.runtime-solutions.com/service-provider-website-design-and-development/,Service Provider,nav,F,/industries/service-providers/,301,yes,
+https://legacy.runtime-solutions.com/pharmaceutical-website-design-and-development/,Pharmaceutical,nav,F,/industries/pharmaceutical/,301,yes,
+https://legacy.runtime-solutions.com/hospitals-website-design-and-development/,Hospitals,nav,F,/industries/hospitals/,301,yes,
+https://legacy.runtime-solutions.com/healthcare-website-design-and-development/,Healthcare,nav,F,/industries/healthcare/,301,yes,
+https://legacy.runtime-solutions.com/real-estate-website-design-and-development/,Real Estate,nav,F,/industries/real-estate/,301,yes,
+https://legacy.runtime-solutions.com/recruitment-website-design-and-development/,Recruitment,nav,F,/industries/recruitment/,301,yes,
+https://legacy.runtime-solutions.com/manufacturing-website-design-and-development/,Manufacturing,nav,F,/industries/manufacturing/,301,yes,
+https://legacy.runtime-solutions.com/logistics-distribution-website-design-and-development/,Logistics & Distribution,nav,F,/industries/logistics/,301,yes,
+,Education / E-Learning,nav (href=#),F no URL,/industries/education/,none (new page),yes,Confirm whether a legacy page exists
+https://legacy.runtime-solutions.com/chat-application-custom-chat-application-development/,Chat Application,nav,F,/solutions/chat-application/,301,yes,
+https://legacy.runtime-solutions.com/hotel-booking-system-custom-hotel-booking-solution/,Hotel Booking System,nav,F,/solutions/hotel-booking/,301,yes,
+,AI Recruitment,nav (href=#),F no URL,/products/ai-recruitment/,none (new page),yes,Confirm whether a legacy page exists
+,FRAMS,nav (href=#),F no URL,/products/frams/,none (new page),yes,Confirm whether a legacy page exists
+,Chatbot For Your Site,nav (href=#),F no URL,/products/chatbot/,none (new page),yes,Confirm whether a legacy page exists
+,LMS,nav (href=#),F no URL,/products/lms/,none (new page),yes,Confirm whether a legacy page exists
+,Ecommerce Solutions,nav (href=#),F no URL,/products/ecommerce/,none (new page),yes,Confirm whether a legacy page exists
+,Survey Application,nav (href=#),F no URL,/products/survey-application/,none (new page),yes,Confirm whether a legacy page exists
+https://legacy.runtime-solutions.com/design/,Our Work › Design,nav + footer,F,,DECISION NEEDED,,"Read content, then choose target (likely /services/brand-content/ or /work/)"
+,Our Work › Technology,nav (href=#),F no URL,/work/,none,yes,
+https://legacy.runtime-solutions.com/marketing/,Our Work › Marketing,nav; linked from home body (www host),F,/services/digital-marketing/,301 (provisional),yes,Verify content first
+https://legacy.runtime-solutions.com/digital-transformation/,Our Work › Digital Transformation,nav + footer; linked from home body (www host),F,/services/digital-strategy/,301 (provisional),yes,Verify content first
+https://legacy.runtime-solutions.com/ui-ux/,Our Work › UI/UX,nav; linked from home body (www host),F,/services/ui-ux-web-tech/,301 (provisional),yes,Verify content first
+https://legacy.runtime-solutions.com/marketing-portfolio/,Portfolio › Marketing,nav,F,/portfolio/?category=marketing,301,yes,
+https://legacy.runtime-solutions.com/technology-portfolio/,Portfolio › Technology,nav,B inspected,/portfolio/?category=technology,301,yes,
+https://legacy.runtime-solutions.com/seo-portfolio/,Portfolio › SEO,nav,F,/portfolio/?category=seo,301,yes,
+https://legacy.runtime-solutions.com/government-projects/,Portfolio › Government,nav + footer,F,/portfolio/?category=government,301,yes,
+https://legacy.runtime-solutions.com/innovations/,Portfolio › Innovations,nav; linked from home body (www host),F,,DECISION NEEDED,,/portfolio/?category=innovations or /services/ai-automation/
+,About › Company,nav (href=#),F no URL,/company/about/,none (new page),yes,Confirm whether a legacy page exists
+,About › Certifications,nav (href=#),F no URL,/company/certifications/,none (new page),yes,Confirm whether a legacy page exists
+,About › Development Methodology,nav (href=#),F no URL,/company/methodology/,none (new page),yes,Confirm whether a legacy page exists
+,About › Career,nav (href=#),F no URL,/company/careers/,none (new page),yes,Confirm whether a legacy page exists
+,About › Our Clients,nav (href=#),F no URL,/company/clients/,none (new page),yes,Confirm whether a legacy page exists
+,About › Reviews,nav (href=#),F no URL,/company/reviews/,none (new page),yes,Confirm whether a legacy page exists
+https://legacy.runtime-solutions.com/project/milestone-tech/,Project: Milestone Tech,technology-portfolio,F,/work/case-studies/milestone-tech/,301,yes,Client display needs approval
+https://legacy.runtime-solutions.com/project/sun-pharmaceuticals/,Project: Sun Pharmaceuticals,technology-portfolio,F,/work/case-studies/sun-pharmaceuticals/,301,yes,Client display needs approval
+https://legacy.runtime-solutions.com/project/nexus-malls/,Project: Nexus Malls,technology-portfolio,F,/work/case-studies/nexus-malls/,301,yes,Client display needs approval
+https://legacy.runtime-solutions.com/project/procurement-australia/,Project: Procurement Australia,technology-portfolio,F,/work/case-studies/procurement-australia/,301,yes,Client display needs approval
+https://legacy.runtime-solutions.com/project/the-home-studio/,Project: The Home Studio,technology-portfolio,F,/work/case-studies/the-home-studio/,301,yes,Client display needs approval
+https://legacy.runtime-solutions.com/project/indian-oil/,Project: Indian Oil,technology-portfolio,F,/work/case-studies/indian-oil/,301,yes,Client display needs approval
+https://legacy.runtime-solutions.com/project/neutopia-australia/,Project: Neutopia Australia,technology-portfolio,F,/work/case-studies/neutopia-australia/,301,yes,Client display needs approval
+https://legacy.runtime-solutions.com/project/medikabazaar/,Project: MedikaBazaar,technology-portfolio,F,/work/case-studies/medikabazaar/,301,yes,Client display needs approval
+https://legacy.runtime-solutions.com/project/red-bangle/,Project: Red Bangle,technology-portfolio,F,/work/case-studies/red-bangle/,301,yes,Client display needs approval
+https://legacy.runtime-solutions.com/project/banking-mobile-application/,Project: Alizz Islamic Bank,technology-portfolio,F,/work/case-studies/banking-mobile-application/,301,yes,Client display needs approval
+https://legacy.runtime-solutions.com/project/hydrogen-for-life/,Project: Hydrogen for Life,technology-portfolio,F,/work/case-studies/hydrogen-for-life/,301,yes,Client display needs approval
+https://legacy.runtime-solutions.com/project/amplify-chicago/,Project: Amplify Chicago,technology-portfolio,F,/work/case-studies/amplify-chicago/,301,yes,Client display needs approval
+https://legacy.runtime-solutions.com/project/jaro-education/,Project: JARO Education,technology-portfolio,F,/work/case-studies/jaro-education/,301,yes,Client display needs approval
+https://legacy.runtime-solutions.com/project/tata-nexon-super-striker-ipl-game/,Project: Tata Motors,technology-portfolio,F,/work/case-studies/tata-nexon-super-striker-ipl-game/,301,yes,Client display needs approval
+https://legacy.runtime-solutions.com/training-your-ai-chatbot-from-website-data-to-custom-documents/,Blog post,blog index p1,F,/insights/articles/training-your-ai-chatbot-from-website-data-to-custom-documents/,301,yes,
+https://legacy.runtime-solutions.com/how-ai-chatbots-are-transforming-customer-support/,Blog post,blog index p1,F,/insights/articles/how-ai-chatbots-are-transforming-customer-support/,301,yes,
+https://legacy.runtime-solutions.com/comprehensive-guide-to-how-to-redesign-your-website-without-hurting-seo/,Blog post,blog index p1,F,/insights/articles/comprehensive-guide-to-how-to-redesign-your-website-without-hurting-seo/,301,yes,
+https://legacy.runtime-solutions.com/voice-search-optimization-why-its-important-in-todays-digital-world/,Blog post,blog index p1,F,/insights/articles/voice-search-optimization-why-its-important-in-todays-digital-world/,301,yes,
+https://legacy.runtime-solutions.com/why-storytelling-is-important-in-digital-marketing/,Blog post,blog index p1,F,/insights/articles/why-storytelling-is-important-in-digital-marketing/,301,yes,
+https://legacy.runtime-solutions.com/why-every-website-needs-an-seo-audit-before-running-ads/,Blog post,blog index p1,F,/insights/articles/why-every-website-needs-an-seo-audit-before-running-ads/,301,yes,
+https://legacy.runtime-solutions.com/shopify-vs-woocommerce-vs-magento-which-is-the-best-e-commerce-platform-for-your-business/,Blog post,blog index p1,F,/insights/articles/shopify-vs-woocommerce-vs-magento-which-is-the-best-e-commerce-platform-for-your-business/,301,yes,
+https://legacy.runtime-solutions.com/complete-guide-to-social-media-management-hacks-in-2025/,Blog post,blog index p1,F,/insights/articles/complete-guide-to-social-media-management-hacks-in-2025/,301,yes,
+https://legacy.runtime-solutions.com/ppc-campaigns-in-ai-search-engines-a-guide-on-how-to-advertise-with-googles-ai-overviews-chatbots/,Blog post,blog index p1,F,/insights/articles/ppc-campaigns-in-ai-search-engines-a-guide-on-how-to-advertise-with-googles-ai-overviews-chatbots/,301,yes,
+https://legacy.runtime-solutions.com/pwas-vs-native-apps-which-is-better-for-your-business-in-2026/,Blog post,blog index p1,F,/insights/articles/pwas-vs-native-apps-which-is-better-for-your-business-in-2026/,301,yes,
+https://legacy.runtime-solutions.com/llm-seo-explained-future-proofing-your-content-for-ai-search-in-2025/,Blog post,blog index p1,F,/insights/articles/llm-seo-explained-future-proofing-your-content-for-ai-search-in-2025/,301,yes,
+https://legacy.runtime-solutions.com/seo-to-aio-how-ai-is-flipping-search-on-its-head/,Blog post,blog index p1,F,/insights/articles/seo-to-aio-how-ai-is-flipping-search-on-its-head/,301,yes,
+https://legacy.runtime-solutions.com/category/technology/,Blog category: technology,blog post tags,F,/insights/?category=technology,301,yes,
+https://legacy.runtime-solutions.com/category/ecommerce-marketing/,Blog category: ecommerce-marketing,blog post tags,F,/insights/?category=ecommerce-marketing,301,yes,
+https://legacy.runtime-solutions.com/category/seo/,Blog category: seo,blog post tags,F,/insights/?category=seo,301,yes,
+https://legacy.runtime-solutions.com/category/digital-marketing/,Blog category: digital-marketing,blog post tags,F,/insights/?category=digital-marketing,301,yes,
+https://legacy.runtime-solutions.com/category/social-media-marketing/,Blog category: social-media-marketing,blog post tags,F,/insights/?category=social-media-marketing,301,yes,
+https://legacy.runtime-solutions.com/category/performance-marketing/,Blog category: performance-marketing,blog post tags,F,/insights/?category=performance-marketing,301,yes,
+https://legacy.runtime-solutions.com/category/ppc/,Blog category: ppc,blog post tags,F,/insights/?category=ppc,301,yes,
+,Blog pages 2–5 and remaining posts,blog pagination,F not opened,/insights/articles/<slug>/,301 per post,yes,Slugs unknown; collect from pages 2–5
+https://www.runtime-solutions.com/ (all paths),Production host (assumed),links and assets on legacy pages,F,same mapping as above,301 once host relationship is confirmed,,Confirm which host is canonical

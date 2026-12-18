@@ -1,0 +1,829 @@
+[
+  {
+    "title": "Nexus Select Trust",
+    "url": "https://www.nexusselecttrust.com/",
+    "domain": "nexusselecttrust.com",
+    "category": "marketing",
+    "categories": [
+      "marketing",
+      "technology"
+    ],
+    "services": [
+      "brand-content"
+    ],
+    "industries": [],
+    "image": "/assets/images/clients/nexus-select-trust.webp",
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "CSP Group",
+    "url": "https://cspgroupme.com/",
+    "domain": "cspgroupme.com",
+    "category": "marketing",
+    "categories": [
+      "marketing",
+      "technology"
+    ],
+    "services": [
+      "brand-content"
+    ],
+    "industries": [
+      "service-providers"
+    ],
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "The Academy Group",
+    "url": "https://theacademygroup.com/",
+    "domain": "theacademygroup.com",
+    "category": "technology",
+    "categories": [
+      "marketing",
+      "technology"
+    ],
+    "services": [
+      "brand-content",
+      "ui-ux-web-tech"
+    ],
+    "industries": [
+      "education"
+    ],
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "ATC Sure",
+    "url": "https://atcsure.com/index.html",
+    "domain": "atcsure.com",
+    "category": "technology",
+    "categories": [
+      "marketing",
+      "technology"
+    ],
+    "services": [
+      "brand-content"
+    ],
+    "industries": [
+      "travel",
+      "service-providers",
+      "logistics"
+    ],
+    "links": {
+      "brand-content": "https://atcsure.com/index.html",
+      "travel": "https://atcsure.com/",
+      "service-providers": "https://atcsure.com/index.html",
+      "logistics": "https://atcsure.com/index.html"
+    },
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "Amplify Chicago",
+    "url": "https://www.amplifychicago.org/",
+    "domain": "amplifychicago.org",
+    "category": "marketing",
+    "categories": [
+      "marketing",
+      "technology"
+    ],
+    "services": [
+      "brand-content",
+      "ui-ux-web-tech"
+    ],
+    "industries": [
+      "education"
+    ],
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "Mosaix",
+    "url": "https://mymosaix.ai/",
+    "domain": "mymosaix.ai",
+    "category": "innovations",
+    "categories": [
+      "marketing",
+      "technology",
+      "innovations"
+    ],
+    "services": [
+      "ui-ux-web-tech",
+      "digital-marketing",
+      "digital-strategy",
+      "ai-automation"
+    ],
+    "industries": [
+      "recruitment"
+    ],
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "Benevolve",
+    "url": "https://benevolve.com/",
+    "domain": "benevolve.com",
+    "category": "technology",
+    "categories": [
+      "technology",
+      "innovations"
+    ],
+    "services": [
+      "ui-ux-web-tech",
+      "digital-strategy",
+      "ai-automation"
+    ],
+    "industries": [
+      "recruitment"
+    ],
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "The Digestive",
+    "url": "https://thedigestive.in/",
+    "domain": "thedigestive.in",
+    "category": "marketing",
+    "categories": [
+      "marketing"
+    ],
+    "services": [
+      "digital-marketing"
+    ],
+    "industries": [],
+    "audiences": [
+      "b2c"
+    ]
+  },
+  {
+    "title": "Medikabazaar",
+    "url": "https://www.medikabazaar.com/shop",
+    "domain": "medikabazaar.com",
+    "category": "technology",
+    "categories": [
+      "marketing",
+      "technology"
+    ],
+    "services": [
+      "digital-marketing",
+      "ecommerce"
+    ],
+    "industries": [
+      "healthcare",
+      "manufacturing"
+    ],
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "Envint Global",
+    "url": "https://envintglobal.com/",
+    "domain": "envintglobal.com",
+    "category": "marketing",
+    "categories": [
+      "marketing",
+      "technology"
+    ],
+    "services": [
+      "digital-marketing"
+    ],
+    "industries": [
+      "service-providers"
+    ],
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "Aspect Infra",
+    "url": "https://www.aspectinfra.com/",
+    "domain": "aspectinfra.com",
+    "category": "technology",
+    "categories": [
+      "technology"
+    ],
+    "services": [
+      "digital-strategy"
+    ],
+    "industries": [],
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "Mahadev Realtors",
+    "url": "https://www.mahadevrealtors.co/english.php",
+    "domain": "mahadevrealtors.co",
+    "category": "technology",
+    "categories": [
+      "marketing",
+      "technology"
+    ],
+    "services": [
+      "digital-strategy"
+    ],
+    "industries": [],
+    "audiences": [
+      "b2c"
+    ]
+  },
+  {
+    "title": "Ornate HK",
+    "url": "https://www.ornatehk.com/",
+    "domain": "ornatehk.com",
+    "category": "technology",
+    "categories": [
+      "technology"
+    ],
+    "services": [
+      "digital-strategy"
+    ],
+    "industries": [],
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "Ghassan Aboud Auto Spare Parts",
+    "url": "https://www.aboudcar.com/",
+    "domain": "aboudcar.com",
+    "category": "technology",
+    "categories": [
+      "technology"
+    ],
+    "services": [
+      "ecommerce"
+    ],
+    "industries": [
+      "manufacturing"
+    ],
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "Skechers",
+    "url": "https://www.skechers.in/",
+    "domain": "skechers.in",
+    "category": "marketing",
+    "categories": [
+      "marketing",
+      "technology"
+    ],
+    "services": [
+      "ecommerce"
+    ],
+    "industries": [],
+    "audiences": [
+      "b2c"
+    ]
+  },
+  {
+    "title": "ToneTag",
+    "url": "https://www.tonetag.com/",
+    "domain": "tonetag.com",
+    "category": "innovations",
+    "categories": [
+      "technology",
+      "innovations"
+    ],
+    "services": [
+      "ai-automation"
+    ],
+    "industries": [],
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "Milestone Technologies Inc.",
+    "url": "https://milestone.tech/",
+    "domain": "milestone.tech",
+    "category": "innovations",
+    "categories": [
+      "technology",
+      "innovations"
+    ],
+    "services": [
+      "ai-automation"
+    ],
+    "industries": [],
+    "image": "/assets/images/clients/milestone-technologies.webp",
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "Traveleast",
+    "url": "https://www.traveleast.in/",
+    "domain": "traveleast.in",
+    "category": "marketing",
+    "categories": [
+      "marketing",
+      "technology"
+    ],
+    "services": [],
+    "industries": [
+      "travel"
+    ],
+    "audiences": [
+      "b2c"
+    ]
+  },
+  {
+    "title": "Jaro Education",
+    "url": "https://www.jaroeducation.com/",
+    "domain": "jaroeducation.com",
+    "category": "technology",
+    "categories": [
+      "marketing",
+      "technology"
+    ],
+    "services": [],
+    "industries": [
+      "education"
+    ],
+    "audiences": [
+      "b2c"
+    ]
+  },
+  {
+    "title": "Newsling",
+    "url": "https://newsling.org/",
+    "domain": "newsling.org",
+    "category": "technology",
+    "categories": [
+      "marketing",
+      "technology"
+    ],
+    "services": [],
+    "industries": [
+      "education"
+    ],
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "Ginco Properties",
+    "url": "https://gincoproperties.ae/",
+    "domain": "gincoproperties.ae",
+    "category": "technology",
+    "categories": [
+      "marketing",
+      "technology"
+    ],
+    "services": [],
+    "industries": [
+      "real-estate"
+    ],
+    "audiences": [
+      "b2c"
+    ]
+  },
+  {
+    "title": "Invespy",
+    "url": "https://invespy.io/",
+    "domain": "invespy.io",
+    "category": "innovations",
+    "categories": [
+      "technology",
+      "innovations"
+    ],
+    "services": [],
+    "industries": [
+      "real-estate"
+    ],
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "Al Zarooni Real Estate",
+    "url": "https://alzaroonirealestate.com/?page_id=12",
+    "domain": "alzaroonirealestate.com",
+    "category": "technology",
+    "categories": [
+      "technology"
+    ],
+    "services": [],
+    "industries": [
+      "real-estate"
+    ],
+    "audiences": [
+      "b2c"
+    ]
+  },
+  {
+    "title": "CBD Corporate",
+    "url": "https://centralbusiness-district.com/",
+    "domain": "centralbusiness-district.com",
+    "category": "technology",
+    "categories": [
+      "marketing",
+      "technology"
+    ],
+    "services": [],
+    "industries": [
+      "real-estate"
+    ],
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "Packiyo",
+    "url": "https://www.packiyo.com/",
+    "domain": "packiyo.com",
+    "category": "innovations",
+    "categories": [
+      "technology",
+      "innovations"
+    ],
+    "services": [],
+    "industries": [
+      "logistics"
+    ],
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "Mahatribes",
+    "url": "https://legacy.runtime-solutions.com/project/mahatribes/",
+    "domain": "legacy.runtime-solutions.com",
+    "category": "seo",
+    "categories": [
+      "seo",
+      "marketing"
+    ],
+    "services": [
+      "digital-marketing"
+    ],
+    "industries": [],
+    "image": "https://legacy.runtime-solutions.com/media/2024/06/MAHA-TRIBES-LOGO.jpg",
+    "audiences": [
+      "b2b"
+    ],
+    "work": "SEO optimisation and search visibility improvements"
+  },
+  {
+    "title": "Tata Structura",
+    "url": "https://legacy.runtime-solutions.com/project/tata-structura/",
+    "domain": "legacy.runtime-solutions.com",
+    "category": "seo",
+    "categories": [
+      "seo",
+      "marketing"
+    ],
+    "services": [
+      "digital-marketing"
+    ],
+    "industries": [
+      "manufacturing"
+    ],
+    "image": "https://legacy.runtime-solutions.com/media/2024/06/TATA-STRUCTURE.jpg",
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "Redfynd",
+    "url": "https://legacy.runtime-solutions.com/project/redfynd/",
+    "domain": "legacy.runtime-solutions.com",
+    "category": "seo",
+    "categories": [
+      "seo",
+      "marketing"
+    ],
+    "services": [
+      "digital-marketing"
+    ],
+    "industries": [],
+    "image": "https://legacy.runtime-solutions.com/media/2024/06/redfyndLogocopy.jpg",
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "DLDCube",
+    "url": "https://legacy.runtime-solutions.com/project/dldcube/",
+    "domain": "legacy.runtime-solutions.com",
+    "category": "seo",
+    "categories": [
+      "seo",
+      "marketing"
+    ],
+    "services": [
+      "digital-marketing"
+    ],
+    "industries": [
+      "real-estate"
+    ],
+    "image": "https://legacy.runtime-solutions.com/media/2024/06/DLD-CUBE-LOGO.jpg",
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "TLPTI",
+    "url": "https://legacy.runtime-solutions.com/project/tlpti-2/",
+    "domain": "legacy.runtime-solutions.com",
+    "category": "seo",
+    "categories": [
+      "seo",
+      "marketing"
+    ],
+    "services": [
+      "digital-marketing"
+    ],
+    "industries": [
+      "education"
+    ],
+    "image": "https://legacy.runtime-solutions.com/media/2024/06/TLPTI.webp",
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "Al Taresh",
+    "url": "https://legacy.runtime-solutions.com/project/al-taresh-2/",
+    "domain": "legacy.runtime-solutions.com",
+    "category": "seo",
+    "categories": [
+      "seo",
+      "marketing"
+    ],
+    "services": [
+      "digital-marketing"
+    ],
+    "industries": [],
+    "image": "https://legacy.runtime-solutions.com/media/2024/06/AL-TARESH-LOGO.jpg",
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "KTM",
+    "url": "https://legacy.runtime-solutions.com/project/ktm/",
+    "domain": "legacy.runtime-solutions.com",
+    "category": "seo",
+    "categories": [
+      "seo",
+      "marketing"
+    ],
+    "services": [
+      "digital-marketing"
+    ],
+    "industries": [],
+    "image": "https://legacy.runtime-solutions.com/media/2024/06/KTM-1.jpg",
+    "audiences": [
+      "b2b",
+      "b2c"
+    ]
+  },
+  {
+    "title": "Red Bangle India",
+    "url": "https://legacy.runtime-solutions.com/project/red-bangle-india/",
+    "domain": "legacy.runtime-solutions.com",
+    "category": "seo",
+    "categories": [
+      "seo",
+      "marketing"
+    ],
+    "services": [
+      "digital-marketing"
+    ],
+    "industries": [],
+    "image": "https://legacy.runtime-solutions.com/media/2024/06/RED-BENGAL-LOGO-1.jpg",
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "Think Right Me",
+    "url": "https://legacy.runtime-solutions.com/project/think-right-me/",
+    "domain": "legacy.runtime-solutions.com",
+    "category": "seo",
+    "categories": [
+      "seo",
+      "marketing"
+    ],
+    "services": [
+      "digital-marketing"
+    ],
+    "industries": [],
+    "image": "https://legacy.runtime-solutions.com/media/2024/06/THINK-RIGHT-1.jpg",
+    "audiences": [
+      "b2b"
+    ]
+  },
+  {
+    "title": "Jharkhand Academic Council Ranchi",
+    "url": "https://legacy.runtime-solutions.com/project/jharkhand-academic-council-ranchi/",
+    "domain": "legacy.runtime-solutions.com",
+    "category": "government",
+    "categories": [
+      "government",
+      "technology"
+    ],
+    "services": [
+      "digital-strategy"
+    ],
+    "industries": [],
+    "image": "https://legacy.runtime-solutions.com/wp-content/uploads/2024/06/JHARKHAND-ACADEMIC.jpg",
+    "audiences": [
+      "b2b"
+    ],
+    "work": "Website development"
+  },
+  {
+    "title": "Girl Rising India",
+    "url": "https://legacy.runtime-solutions.com/project/girl-rising-india/",
+    "domain": "legacy.runtime-solutions.com",
+    "category": "government",
+    "categories": [
+      "government",
+      "marketing"
+    ],
+    "services": [
+      "digital-marketing"
+    ],
+    "industries": [],
+    "audiences": [
+      "b2b"
+    ],
+    "work": "Website and social media launch"
+  },
+  {
+    "title": "Help Me See",
+    "url": "https://legacy.runtime-solutions.com/project/help-me-see/",
+    "domain": "legacy.runtime-solutions.com",
+    "category": "government",
+    "categories": [
+      "government",
+      "technology"
+    ],
+    "services": [
+      "ui-ux-web-tech"
+    ],
+    "industries": [],
+    "audiences": [
+      "b2b"
+    ],
+    "work": "Webpage development"
+  },
+  {
+    "title": "CCVIS",
+    "url": "https://legacy.runtime-solutions.com/project/ccvis/",
+    "domain": "legacy.runtime-solutions.com",
+    "category": "government",
+    "categories": [
+      "government",
+      "technology"
+    ],
+    "services": [
+      "ui-ux-web-tech"
+    ],
+    "industries": [],
+    "audiences": [
+      "b2b"
+    ],
+    "work": "Webpage development"
+  },
+  {
+    "title": "NFAI",
+    "url": "https://legacy.runtime-solutions.com/project/national-film-archive-of-india-nfai/",
+    "domain": "legacy.runtime-solutions.com",
+    "category": "government",
+    "categories": [
+      "government",
+      "technology"
+    ],
+    "services": [
+      "ui-ux-web-tech"
+    ],
+    "industries": [],
+    "audiences": [
+      "b2b"
+    ],
+    "work": "Website development"
+  },
+  {
+    "title": "Film Division",
+    "url": "https://legacy.runtime-solutions.com/project/film-division/",
+    "domain": "legacy.runtime-solutions.com",
+    "category": "government",
+    "categories": [
+      "government",
+      "technology"
+    ],
+    "services": [
+      "ui-ux-web-tech"
+    ],
+    "industries": [],
+    "audiences": [
+      "b2b"
+    ],
+    "work": "Website development"
+  },
+  {
+    "title": "POCRA",
+    "url": "https://legacy.runtime-solutions.com/project/project-on-climate-resilient-agriculture-pocra/",
+    "domain": "legacy.runtime-solutions.com",
+    "category": "government",
+    "categories": [
+      "government",
+      "technology"
+    ],
+    "services": [
+      "ui-ux-web-tech"
+    ],
+    "industries": [],
+    "audiences": [
+      "b2b"
+    ],
+    "work": "Mobile applications and web application development"
+  },
+  {
+    "title": "SAFCA",
+    "url": "https://legacy.runtime-solutions.com/project/safca/",
+    "domain": "legacy.runtime-solutions.com",
+    "category": "government",
+    "categories": [
+      "government",
+      "technology"
+    ],
+    "services": [
+      "ui-ux-web-tech"
+    ],
+    "industries": [],
+    "audiences": [
+      "b2b"
+    ],
+    "work": "Application development"
+  },
+  {
+    "title": "SEBI",
+    "url": "https://legacy.runtime-solutions.com/project/virtual-museum-sebi/",
+    "domain": "legacy.runtime-solutions.com",
+    "category": "government",
+    "categories": [
+      "government",
+      "technology"
+    ],
+    "services": [
+      "ui-ux-web-tech"
+    ],
+    "industries": [],
+    "audiences": [
+      "b2b"
+    ],
+    "work": "Virtual museum development"
+  },
+  {
+    "title": "Maha Aadim - TRTI Pune",
+    "url": "https://legacy.runtime-solutions.com/project/maha-aadim-trti-pune/",
+    "domain": "legacy.runtime-solutions.com",
+    "category": "government",
+    "categories": [
+      "government",
+      "technology"
+    ],
+    "services": [
+      "ui-ux-web-tech"
+    ],
+    "industries": [],
+    "audiences": [
+      "b2b"
+    ],
+    "work": "App development and web portal delivery"
+  },
+  {
+    "title": "Maha Tribes - TRTI Pune",
+    "url": "https://legacy.runtime-solutions.com/project/maha-tribes-trti-pune/",
+    "domain": "legacy.runtime-solutions.com",
+    "category": "government",
+    "categories": [
+      "government",
+      "technology"
+    ],
+    "services": [
+      "ui-ux-web-tech"
+    ],
+    "industries": [],
+    "audiences": [
+      "b2b"
+    ],
+    "work": "App development and web portal delivery"
+  }
+]

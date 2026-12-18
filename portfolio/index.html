@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script>document.documentElement.classList.add("js");try{if(sessionStorage.getItem("rt-pt")){sessionStorage.removeItem("rt-pt");document.documentElement.classList.add("pt-cover","was-covered");setTimeout(function(){document.documentElement.classList.remove("pt-cover")},3000)}}catch(e){}</script>
+  <style>html.pt-cover{background:#92C800}html.pt-cover body{visibility:hidden}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#92C800">
+  <meta name="description" content="Runtime Solutions">
+  <title>Portfolio | Runtime Solutions</title>
+  <link rel="icon" href="/assets/images/logo/runtime-logo.png">
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-tight-latin-wght-normal.woff2" crossorigin>
+  <link rel="preload" as="image" href="/assets/img/skechers.webp">
+  <link rel="stylesheet" href="/css/rt.css">
+  <script defer src="/js/vendor/gsap.min.js"></script>
+  <script defer src="/js/vendor/ScrollTrigger.min.js"></script>
+  <script type="module" src="/js/rt/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div data-component="header"></div>
+  <main id="main">
+    <section class="ph ph--l s-ink" aria-labelledby="page-title">
+      <div class="container"><nav aria-label="Breadcrumb"><ol class="ph__crumb"><li><a href="/">Home</a></li><li><a href="/portfolio/">Our Work</a></li><li aria-current="page">Portfolio</li></ol></nav></div>
+      <div class="container ph__stage">
+        <h1 class="ph__title" id="page-title">Real projects, thoughtfully delivered.</h1>
+        <figure class="ph__subject" aria-hidden="true"><img src="/assets/img/skechers.webp" alt="" width="900" height="1100" fetchpriority="high"></figure>
+      </div>
+      <div class="container"><div class="ph__foot"><div><p class="lead">Browse selected work across technology, marketing, design and digital transformation.</p><p>Technology / Marketing / Design</p></div><div class="actions"><a class="btn btn--accent" href="/contact/">Discuss a project <span class="ico" aria-hidden="true">↗</span></a><a class="btn btn--secondary" href="/work/">View case studies</a></div></div></div>
+    </section>
+
+<section class="section work-proof s-champagne"><div class="container"><header class="sec-head"><h2>Explore the portfolio</h2></header><div aria-label="Filter projects" class="filters filters--dropdown"><label class="filters__field">Category<select data-filter-category=""><option value="all">All categories</option><option value="marketing">Marketing</option><option value="technology">Technology</option><option value="seo">SEO</option><option value="government">Government</option><option value="innovations">Innovations</option></select></label><label class="filters__field">Audience<select data-filter-audience=""><option value="all">All audiences</option><option value="b2b">B2B</option><option value="b2c">B2C</option></select></label></div><div aria-label="Portfolio projects" class="portfolio-grid" data-cards="projects" data-template="project-card" role="list"><div class="work-proof__panel"><div><span class="work-proof__number">Portfolio</span><h3>Project references are loading</h3><p>Published links and visual previews will appear here where reference data exists.</p></div></div></div></div></section>
+
+  </main>
+  <div data-component="contact-cta"></div>
+  <div data-component="footer"></div>
+</body>
+</html>
