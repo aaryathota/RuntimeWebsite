@@ -53,6 +53,21 @@ if (document.querySelector('[data-case-dir]')) {
 }
 html.classList.add('is-ready');
 window.dispatchEvent(new CustomEvent('rt:ready'));
+jumpToHash();
+
+/* Links like /contact/#enquiry land on the form itself. Components load after the browser's own
+   anchor jump, so the jump is redone once the page is built, below the fixed header. */
+function jumpToHash() {
+  if (location.hash.length < 2) return;
+  let t;
+  try { t = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch (e) { return; }
+  if (!t) return;
+  requestAnimationFrame(() => {
+    const y = Math.max(0, t.getBoundingClientRect().top + scrollY - (document.querySelector('.hd')?.offsetHeight || 0));
+    if (window.rtLenis) window.rtLenis.scrollTo(y, { immediate: true, force: true });
+    else scrollTo(0, y);
+  });
+}
 
 /* -------------------------------------------------------------------------- */
 
