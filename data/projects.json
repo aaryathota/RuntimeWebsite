@@ -6,6 +6,7 @@
     "category": "marketing",
     "categories": [
       "marketing",
+      "seo",
       "technology"
     ],
     "services": [
@@ -15,7 +16,12 @@
     "image": "/assets/images/clients/nexus-select-trust.webp",
     "audiences": [
       "b2b"
-    ]
+    ],
+    "work": "Google SEO",
+    "industry": "Real Estate Investment Trusts",
+    "brief": "Nexus has emerged to be biggest retail real estate platform in India, ever since its penetration in the dynamic and competitive market in 2016. They needed traffic on their website through on-page and off-page SEO.",
+    "impact": "Avg. Organic Traffic - 4287.5; Avg. Engagement Rate - 63.76%",
+    "case": "/work/nexus-select-trust/"
   },
   {
     "title": "CSP Group",
@@ -101,7 +107,10 @@
     ],
     "audiences": [
       "b2b"
-    ]
+    ],
+    "work": "Website Development",
+    "brief": "Amplify Chicago is a wealth-building pathway integrating career, leadership, and entrepreneurship for 20 to 26-year-old young men and women from underserved communities. They required a website to showcase their cause, their solution, and their services.",
+    "case": "/work/amplify-chicago/"
   },
   {
     "title": "Mosaix",
@@ -170,6 +179,7 @@
     "category": "technology",
     "categories": [
       "marketing",
+      "seo",
       "technology"
     ],
     "services": [
@@ -182,7 +192,11 @@
     ],
     "audiences": [
       "b2b"
-    ]
+    ],
+    "work": "Performance Marketing",
+    "industry": "Pharmaceutical",
+    "brief": "MedikaaBazaar aims to bring positive change in the current complex structure of medical supplies and make it easily accessible. They aim to accomplish this using the power of technology, breaking all geographical barriers. They wanted a digital marketing partner to execute their performance marketing campaigns and provide SEO Services.",
+    "impact": "On Google Clicks - 1,124 Impressions - 17,792; On LinkedIN Clicks -297 Impressions -28,115"
   },
   {
     "title": "Envint Global",
@@ -209,6 +223,7 @@
     "domain": "aspectinfra.com",
     "category": "technology",
     "categories": [
+      "marketing",
       "technology"
     ],
     "services": [
@@ -217,7 +232,11 @@
     "industries": [],
     "audiences": [
       "b2b"
-    ]
+    ],
+    "work": "Social Media Marketing · Content Development · Designing Creatives",
+    "industry": "Infrastructure",
+    "brief": "​​Aspect Infrastructure and Construction comes to elevate the standards of infrastructure and construction with its cutting-edge technology, skilled engineers, and a vision to leave a legacy for future generations to come. They required a digital partner for Social Media Marketing, Content Development and Designing Creatives.",
+    "impact": "Instagram - 32 posts | 131 Followers | 1,679 Account reach | 101 Account Engagment | 6,587 Impressions | 602 Profile visits Facebook - 32 posts | 8 Followers | 37 Account reach | 171 Profile vists Linkedin - 32 posts | 21 Followers | 11.88 Engagment rate | 1,661 Impressions | 532 Profile visits Twitter - 32 posts | 11 Followers | 889 Impressions | 7.2% Engagement rate"
   },
   {
     "title": "Mahadev Realtors",
@@ -310,8 +329,9 @@
     "domain": "milestone.tech",
     "category": "innovations",
     "categories": [
-      "technology",
-      "innovations"
+      "innovations",
+      "marketing",
+      "technology"
     ],
     "services": [
       "ai-automation"
@@ -320,7 +340,10 @@
     "image": "/assets/images/clients/milestone-technologies.webp",
     "audiences": [
       "b2b"
-    ]
+    ],
+    "work": "Social Media Marketing · Performance Marketing",
+    "industry": "EdTech Platform",
+    "brief": "Milestone Technologies is a leading global IT services and digital solutions provider that collaborates with organizations worldwide to revolutionize their technology infrastructure and digital capabilities. They required a creative partner for a professional approach for their presentations and social media posts. They also wanted a digital marketing partner to execute their entire paid media campaigns on Google."
   },
   {
     "title": "Traveleast",
@@ -354,7 +377,11 @@
     ],
     "audiences": [
       "b2c"
-    ]
+    ],
+    "work": "Website Development · Website Maintenance · SEO Services",
+    "industry": "E-Learning Platform",
+    "brief": "Jaro Education is an Indian education and training organization that primarily focuses on providing online and distance learning programs. They required a website that would cater to prospective students, working professionals, and educational institutions to explore their various education and training offerings. They also wanted a website maintenance partner along with regular server management and SEO services.",
+    "case": "/work/jaro-education/"
   },
   {
     "title": "Newsling",
@@ -463,8 +490,8 @@
     "domain": "legacy.runtime-solutions.com",
     "category": "seo",
     "categories": [
-      "seo",
-      "marketing"
+      "marketing",
+      "seo"
     ],
     "services": [
       "digital-marketing"
@@ -474,7 +501,9 @@
     "audiences": [
       "b2b"
     ],
-    "work": "SEO optimisation and search visibility improvements"
+    "work": "Google SEO",
+    "brief": "Maha Tribes is a project of the Maharashtra State Tribal Research and Training Institute in Pune. Runtime Solutions has developed Maha Tribes, an e-marketplace Web Portal and Mobile App for Maharashtra's Self Help Groups (SHGs) / Scheduled Tribes Artisans. They wanted to improve their brand’s visibility via SEO services.",
+    "case": "/work/maha-tribes/"
   },
   {
     "title": "Tata Structura",
@@ -482,8 +511,8 @@
     "domain": "legacy.runtime-solutions.com",
     "category": "seo",
     "categories": [
-      "seo",
-      "marketing"
+      "marketing",
+      "seo"
     ],
     "services": [
       "digital-marketing"
@@ -494,7 +523,11 @@
     "image": "https://legacy.runtime-solutions.com/media/2024/06/TATA-STRUCTURE.jpg",
     "audiences": [
       "b2b"
-    ]
+    ],
+    "work": "Google SEO",
+    "industry": "Structural Steel Pipes & Tube Manufacturers",
+    "brief": "Made of the finest hot rolled steel coils from Tata Steel, the Tata Structura Steel Hollow sections are amongst the best construction products across the country. They wanted to Improve their search engine ranking and website performance.",
+    "impact": "Avg. Organic Traffic - 2664.875; Avg. Engagement Rate - 63.22%"
   },
   {
     "title": "Redfynd",
@@ -502,8 +535,8 @@
     "domain": "legacy.runtime-solutions.com",
     "category": "seo",
     "categories": [
-      "seo",
-      "marketing"
+      "marketing",
+      "seo"
     ],
     "services": [
       "digital-marketing"
@@ -512,7 +545,11 @@
     "image": "https://legacy.runtime-solutions.com/media/2024/06/redfyndLogocopy.jpg",
     "audiences": [
       "b2b"
-    ]
+    ],
+    "work": "Google SEO",
+    "industry": "Fashion and Beauty E-commerce",
+    "brief": "Redfynd's vision is to simplify the online shopping. We want to connect brands with their customers when it matters most. They wanted to increase user engagement and ranking through SEO to compete with other brands like Flipkart and Myntra.",
+    "impact": "Avg. Organic Traffic - 51356 Avg.; Engagement Rate - 96.505%"
   },
   {
     "title": "DLDCube",
@@ -520,8 +557,8 @@
     "domain": "legacy.runtime-solutions.com",
     "category": "seo",
     "categories": [
-      "seo",
-      "marketing"
+      "marketing",
+      "seo"
     ],
     "services": [
       "digital-marketing"
@@ -532,7 +569,11 @@
     "image": "https://legacy.runtime-solutions.com/media/2024/06/DLD-CUBE-LOGO.jpg",
     "audiences": [
       "b2b"
-    ]
+    ],
+    "work": "Google SEO",
+    "industry": "Real Estate",
+    "brief": "The Cube Center is an integrated customer service center affiliated with the Land Department in the Emirate of Dubai, United Arab Emirates. They wanted to increase site visibility on UAE Search Engine and enhance the online credibility of DLD Cube. They also wanted Arabic Content optimization and mapping niche-relevant keywords and service keywords based on Search Intent.Their objective required dual language content optimization for SEO.",
+    "impact": "We have achieved growth in organic users, increased new users and Sessions from Jan to May 2023 as compared to Aug to Dec 2022."
   },
   {
     "title": "TLPTI",
@@ -540,8 +581,8 @@
     "domain": "legacy.runtime-solutions.com",
     "category": "seo",
     "categories": [
-      "seo",
-      "marketing"
+      "marketing",
+      "seo"
     ],
     "services": [
       "digital-marketing"
@@ -552,7 +593,11 @@
     "image": "https://legacy.runtime-solutions.com/media/2024/06/TLPTI.webp",
     "audiences": [
       "b2b"
-    ]
+    ],
+    "work": "Social Media Marketing · Designing Creatives · Paid Media · Live Shoots",
+    "industry": "Dance Organisation",
+    "brief": "The Terence Lewis Contemporary Dance Company (voted India’s Number 1 dance company) and the Terence Lewis Professional Training Institute are widely-acknowledged as the country’s most popular and reputed dance organisations. They required a digital media partner for Social Media Marketing, Designing Creatives, Paid Media and Live Shoots.",
+    "impact": "Instagram - 150000 followers | 1000 + creatives | 9.1 million Reach | 240.2K Profiel visits Facebook - 78.3K Followers | 257.5 million Reach ,64.5K Profile visits"
   },
   {
     "title": "Al Taresh",
@@ -560,8 +605,8 @@
     "domain": "legacy.runtime-solutions.com",
     "category": "seo",
     "categories": [
-      "seo",
-      "marketing"
+      "marketing",
+      "seo"
     ],
     "services": [
       "digital-marketing"
@@ -570,7 +615,11 @@
     "image": "https://legacy.runtime-solutions.com/media/2024/06/AL-TARESH-LOGO.jpg",
     "audiences": [
       "b2b"
-    ]
+    ],
+    "work": "Performance Marketing",
+    "industry": "Government Services",
+    "brief": "Al Taresh Group is a specialized service company in government transactions in all its forms, through its three main leading companies in the fields of supporting new companies, business owners and individuals getting approvals, registrations, documentation, and many more other services with the various governmental bodies in Dubai. They required a digital media partner for Performance Marketing campaigns.",
+    "impact": "Leads Generated 3.5K+ Conversion On google Impressions – 2M+ Clicks – 32K+"
   },
   {
     "title": "KTM",
@@ -578,8 +627,8 @@
     "domain": "legacy.runtime-solutions.com",
     "category": "seo",
     "categories": [
-      "seo",
-      "marketing"
+      "marketing",
+      "seo"
     ],
     "services": [
       "digital-marketing"
@@ -589,7 +638,11 @@
     "audiences": [
       "b2b",
       "b2c"
-    ]
+    ],
+    "work": "SERP optimisation",
+    "industry": "Automotive",
+    "brief": "KTM exists and operates around a philosophy of being READY TO RACE. KTM develops motorcycles that are tuned and ready to line up on the grid. They required SERP optimisation services.",
+    "impact": "On Google 10K+ Visitors; 5K+ Unique Visitors; 15K+ Pageviews"
   },
   {
     "title": "Red Bangle India",
@@ -597,8 +650,9 @@
     "domain": "legacy.runtime-solutions.com",
     "category": "seo",
     "categories": [
+      "marketing",
       "seo",
-      "marketing"
+      "technology"
     ],
     "services": [
       "digital-marketing"
@@ -607,7 +661,11 @@
     "image": "https://legacy.runtime-solutions.com/media/2024/06/RED-BENGAL-LOGO-1.jpg",
     "audiences": [
       "b2b"
-    ]
+    ],
+    "work": "Google SEO",
+    "industry": "Brand Content Production Agency",
+    "brief": "Red Bangle is a global video production agency. They work in a plethora of domains like great TV commercials, digital video ads, product videos, corporate video production, documentary films, a corporate photography crew, or a host of other film, video, audio, and photography services. They required a digital partner for SEO and lead generation services",
+    "impact": "On Google; Clicks - 4,836; Impressions - 202,105"
   },
   {
     "title": "Think Right Me",
@@ -615,8 +673,8 @@
     "domain": "legacy.runtime-solutions.com",
     "category": "seo",
     "categories": [
-      "seo",
-      "marketing"
+      "marketing",
+      "seo"
     ],
     "services": [
       "digital-marketing"
@@ -625,7 +683,11 @@
     "image": "https://legacy.runtime-solutions.com/media/2024/06/THINK-RIGHT-1.jpg",
     "audiences": [
       "b2b"
-    ]
+    ],
+    "work": "Google SEO",
+    "industry": "Meditation & Mindfulness",
+    "brief": "ThinkRight is India’s leading meditation and mindfulness destination, guiding people to live a happy and balanced life. They required a digital media partner for SEO services.",
+    "impact": "On Google 108K+ Visitors; 107K+ Unique Visitors; 229K+ Pageviews"
   },
   {
     "title": "Jharkhand Academic Council Ranchi",
@@ -662,7 +724,10 @@
     "audiences": [
       "b2b"
     ],
-    "work": "Website and social media launch"
+    "work": "Website Social Media Launch",
+    "industry": "Cause Marketing",
+    "brief": "Girl Rising India leverages the power of storytelling and creative media content to shift attitudes and change behavior around gender stereotypes. It inspires adolescents - especially girls - to imagine and believe in their dreams and aspirations as well as empowers communities to break down the barriers holding girls back. To wanted to create a buzz before, during and after the launch of Girl Rising India campaign, and needed experts to handle their end-to-end social media and interactions.",
+    "impact": "40K Likes; 97k Impressions; 4.2k Followers"
   },
   {
     "title": "Help Me See",
@@ -680,7 +745,9 @@
     "audiences": [
       "b2b"
     ],
-    "work": "Webpage development"
+    "work": "Webpage Development",
+    "industry": "Development of underprivilegeddged",
+    "brief": "The HelpMeSee mission is to restore vision to people living with severe visual impairment and blindness due to cataract worldwide. They wanted to promote a fundraising event 'Music for Vision' to raise awareness and funds for Cataract patients in India. They requiredan online platform to drive ticket sales and promoted the same via digital and social media marketing."
   },
   {
     "title": "CCVIS",
@@ -698,7 +765,9 @@
     "audiences": [
       "b2b"
     ],
-    "work": "Webpage development"
+    "work": "Webpage Development",
+    "industry": "Statistical Development",
+    "brief": "Obtaining Caste Certifications from Caste Certificate Verification Information System was a difficult task and time-consuming process and with digitalization it has now become easier. They required an online platform where all the offline functionalities required for acquiring caste certificates can be done online."
   },
   {
     "title": "NFAI",
@@ -716,7 +785,10 @@
     "audiences": [
       "b2b"
     ],
-    "work": "Website development"
+    "work": "Website Development",
+    "industry": "Media unit of the Ministry of Information and Broadcasting",
+    "brief": "The NFDC-National Film Archive of India (NFDC-NFAI) aims to trace, acquire and preserve for posterity the heritage of national cinema and a representative collection of world cinema, to classify and document data related to film and undertake and encourage research on cinema and to act as a center for the dissemination of film culture in the country, and to promote Indian cinema abroad. They required development of an archive website for preserving Indian cinematic heritage. It would be catalogued on basis of Film Name, Language, Country, Year, Director.",
+    "case": "/work/nfai-film-archive/"
   },
   {
     "title": "Film Division",
@@ -734,7 +806,9 @@
     "audiences": [
       "b2b"
     ],
-    "work": "Website development"
+    "work": "Website Development",
+    "industry": "Electronic media",
+    "brief": "The Ministry of Information and Broadcasting is entrusted with the task of disseminating information about government policies, schemes and programmes through the different medium of mass communication covering radio, television, press, social media, printed publicity like booklets; posters, outdoor publicity including through traditional modes of communication such as dance, drama, folk recitals, puppet shows etc. They required development of light and user-friendly website."
   },
   {
     "title": "POCRA",
@@ -752,7 +826,10 @@
     "audiences": [
       "b2b"
     ],
-    "work": "Mobile applications and web application development"
+    "work": "Mobile Applications Web Application",
+    "industry": "Development",
+    "brief": "The Project Development Objective (PDO) is to enhance climate resilience and profitability of smallholder farming systems in selected districts of Maharashtra. The project is built around a comprehensive, multi-sector approach that focuses specifically on building climate resilience in agriculture through scaling up tested technologies and practices. They required a mobile application and web application to achieve their objective.",
+    "case": "/work/pocra/"
   },
   {
     "title": "SAFCA",
@@ -770,7 +847,10 @@
     "audiences": [
       "b2b"
     ],
-    "work": "Application development"
+    "work": "Application Development",
+    "industry": "Child Care Institutions",
+    "brief": "Safca is a digital tool used to assess the standards of safety and care provided in Child Care Institutions (CCIs). They required an application for scoring evaluation system based on the qualitative answers selected by the user conducting the survey.",
+    "case": "/work/safca-safety-and-care/"
   },
   {
     "title": "SEBI",
@@ -788,7 +868,10 @@
     "audiences": [
       "b2b"
     ],
-    "work": "Virtual museum development"
+    "work": "Virtual Museum Development",
+    "industry": "Regulatory Body for Securities Market",
+    "brief": "The Securities and Exchange Board of India was constituted as a non-statutory body on April 12, 1988 through a resolution of the Government of India. They required a virtual museum of Indian Securities Market that would be built in the 3D walkthrough environment giving visitors the feel and experience of visiting the actual physical museum.",
+    "case": "/work/sebi-virtual-museum/"
   },
   {
     "title": "Maha Aadim - TRTI Pune",
@@ -806,7 +889,10 @@
     "audiences": [
       "b2b"
     ],
-    "work": "App development and web portal delivery"
+    "work": "App Development Web Portal",
+    "industry": "Tribal Development",
+    "brief": "Maha Aadim works on protection and improvement of tribal population of Mahrashtra,in terms of social indicators such as livelihood, health, nutrition and education to reduce their vulnerability. They required a portal to ensure the digitization of Particularly Vulnerable Tribal Groups (PVTG), which will help the Government to plan need-based policies for direct impact on the PVTGs in the State of Maharashtra. They also needed a app with similar requisites.",
+    "case": "/work/maha-aadim/"
   },
   {
     "title": "Maha Tribes - TRTI Pune",
@@ -824,6 +910,359 @@
     "audiences": [
       "b2b"
     ],
-    "work": "App development and web portal delivery"
+    "work": "App Development Web Portal",
+    "industry": "Ecommerce Marketplace",
+    "brief": "Maha Tribes is a project of the Maharashtra State Tribal Research and Training Institute in Pune. Runtime Solutions has developed for Maha Tribes, an e-marketplace web portal and a mobile app for Maharashtra's Self Help Groups (SHGs) / Scheduled Tribes Artisans. They required an e-commerce website where exclusive and authentic tribal artwork can be purchased. They also needed and app with similar requisites.",
+    "case": "/work/maha-tribes/"
+  },
+  {
+    "title": "Vacations Exotica",
+    "category": "marketing",
+    "categories": [
+      "marketing"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Performance Marketing",
+    "industry": "Travel Management",
+    "brief": "Vacations Exotica is a one-stop shop for all your travel & holiday needs. They provide air tickets, hotels, holiday and LTC packages at best Prices. They required a digital media partner for Performance Marketing campaigns.",
+    "impact": "Performance on Facebook and Instagram: Achieved over 10 million impressions, 100,000 link clicks, and 7,500 leads through Facebook and Instagram campaigns, demonstrating significant engagement and lead generation. Results from Google Ads: Garnered over 1.7 million impressions, 50,000 link clicks, and 4,000 leads on Google Ads, showing effective reach and conversion activities. Combined Campaign Achievements: Across Facebook, Instagram, LinkedIn, and Google Ads, the campaigns collectively amassed more than 120 million impressions, 150,000 link clicks, and 12,000 leads, indicating a broad and impactful digital presence. Budget Utilization and Revenue Generation: With a monthly expenditure of ₹400,000, the campaigns successfully generated over ₹100 million in revenue each month, showcasing a substantial return on investment of 25X.",
+    "image": "/assets/images/portfolio/vacations-exotica.webp"
+  },
+  {
+    "title": "Project Positive",
+    "category": "marketing",
+    "categories": [
+      "marketing"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Social Media Marketing · Content Development · Designing Creatives · Paid Media · On-site social media Coverage",
+    "industry": "Health and wellness",
+    "brief": "The Positivity Project is a foundation that aims at creating a shift in the world by promoting articles on health, well-being and spirituality as well as discourses, conversations, workshops and talks by experts and masters towards building a healthy, vibrant and progressive society. They required a digital media partner for Social Media Marketing, Content Development, Designing Creatives, Paid Media, On-site social media coverage.",
+    "impact": "85 META / Twitter posts (static + reels) 1 aftermovie Instagram - 7,27,829 reach | 2,304 Profile vists Facebook - 13,83,960 Reach | 3,355 Profile visits Twitter - 22 Followers | 4.7K Impressions | 187 Profile visits | 72% Engagment rate",
+    "image": "/assets/images/portfolio/project-positive.webp"
+  },
+  {
+    "title": "ICRA Analytics",
+    "category": "marketing",
+    "categories": [
+      "marketing"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Creative Support (designing statics emailers videos)",
+    "industry": "Financial Services",
+    "brief": "ICRA Analytics Ltd, a wholly owned subsidiary of ICRA Ltd, provides services, solutions, analytics and digital platforms for Risk Management, Market Data, Knowledge Services, Consulting, Grading and Counterparty Risk Assessment. They required a digital media partner for ​​Creative Suppor for (designing statics, emailers and videos",
+    "image": "/assets/images/portfolio/icra-analytics.webp"
+  },
+  {
+    "title": "Gulf Master Mechanics",
+    "category": "marketing",
+    "categories": [
+      "marketing"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Social Media Marketing · Content Development · Designing Creatives · Digital Campaigning",
+    "industry": "Oil lube and Filter service",
+    "brief": "Gulf Master Mechanic is an invitation-only program and the enrollment is through Gulf Sales Officer. They required a digital media partner for ​​Social Media Marketing, Content Development, Designing Creatives, and Digital Campaigning.",
+    "impact": "Facebook - 1000 + creatives (7 days) | 20k followers",
+    "image": "/assets/images/portfolio/gulf-master-mechanics.webp"
+  },
+  {
+    "title": "EassyLife",
+    "category": "marketing",
+    "categories": [
+      "marketing"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Performance Marketing",
+    "industry": "Services",
+    "brief": "Eassylife allows you to book any service, any place, any time, 24X7 at prices you will love. All your favorite and daily essential service categories are available on Eassylife App. They required a digital partner to increase the number of app installs and registrations for the Eassylife app in Mumbai and Gurugram. (Targeting Channels:META, Google)",
+    "impact": "7300 App Install, 3500 Registrations .Budget:- ₹332,603.65",
+    "image": "/assets/images/portfolio/eassylife.webp"
+  },
+  {
+    "title": "Nexus Malls",
+    "category": "marketing",
+    "categories": [
+      "marketing",
+      "technology"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Business strategizing · Social Media Marketing · Email Marketing",
+    "industry": "Retail and Shopping",
+    "brief": "Nexus Malls is one of India's largest retail real estate platforms with a bouquet of 17 marquee malls across 13 major cities. They required a digital media partner for Business strategizing, Social Media Marketing, and Email Marketing.",
+    "image": "/assets/images/portfolio/nexus-malls-2.webp"
+  },
+  {
+    "title": "Bajaj Electricals",
+    "category": "marketing",
+    "categories": [
+      "marketing"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Creatives for Animated Emailers · Presentations and Pitch Decks",
+    "industry": "Electrical Equipment",
+    "brief": "Bajaj Electricals’ business portfolio spans Consumer Products (Appliances, Fans, Cookware) and Lighting Solutions (Consumer and Professional Lighting). They required a digital media partner for the smooth cultivation of creatives for animated Emailers, Presentations, and Pitch Decks.",
+    "image": "/assets/images/portfolio/bajaj-electricals.webp"
+  },
+  {
+    "title": "Church Resources",
+    "category": "marketing",
+    "categories": [
+      "marketing"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Creative Design · Mail Campaigns · Site Changes",
+    "brief": "They wanted a digital partner to promote the services offered by Church Resources – an Australian NFP, through Mailers and Social Media Campaigns",
+    "image": "/assets/images/portfolio/church-resources.webp"
+  },
+  {
+    "title": "Sogeti Labs",
+    "category": "marketing",
+    "categories": [
+      "marketing"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Creative Design · Brand Rebuilding",
+    "industry": "IT",
+    "brief": "SogetiLabs is a community of over 150 technology leaders from Sogeti worldwide. SogetiLabs covers a wide range of digital technology expertise. They wanted a portal for its technology group for postings about Business Technology and Innovation.",
+    "image": "/assets/images/portfolio/sogeti-labs.webp"
+  },
+  {
+    "title": "Revvlocity",
+    "category": "marketing",
+    "categories": [
+      "marketing"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Social Media Marketing · Copy Writing",
+    "industry": "Technology",
+    "brief": "Revvlocity offers a suite of comprehensive solutions that help them get there. From analyzing and improving marketing campaigns to generate highly qualified leads to setting up high-touch strategic appointments with potential customers to building cutting-edge market intelligence. They required a digital marketing partner to handle their social media needs of crafting engaging content to create captivating creatives to drive traffic to their website.",
+    "image": "/assets/images/portfolio/revvlocity.webp"
+  },
+  {
+    "title": "Sun Pharmaceutical",
+    "category": "marketing",
+    "categories": [
+      "marketing"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Video Marketing",
+    "industry": "Pharmaceutical",
+    "brief": "Sun Pharmaceutical Industries Ltd. (Sun Pharma) is the fourth largest specialty generic pharmaceutical company in the world . They required an all-rounder partner to produce a series of 90 targeted animated videos, each 30 seconds long, promoting Sun Pharma’s product - Revital H, to the retailers. The animated videos would focus on the benefits, features, and usage of Revital H, enhancing its brand visibility and market reach.",
+    "image": "/assets/images/portfolio/sun-pharmaceutical-industries-ltd.webp"
+  },
+  {
+    "title": "Emaar Entertainment",
+    "category": "marketing",
+    "categories": [
+      "marketing"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Performance Marketing",
+    "industry": "Shopping and Retail",
+    "brief": "Emaar Entertainment is one of the most valuable and admired companies. With proven competencies in properties, shopping malls & retail, and hospitality & leisure, Emaar shapes new lifestyles with a focus on design excellence, build quality, and timely delivery. They required performance marketing service to increase ticket sales of entertainment shows such as plays, concerts, reels, cinemas, and movies using Facebook and Instagram, TikTok, and Google Ads platforms.",
+    "impact": "Tickets Sold - 96K+; On Google Impressions –119M + Link Clicks – 1M+",
+    "image": "/assets/images/portfolio/emaar-entertainment.webp"
+  },
+  {
+    "title": "Raysil",
+    "category": "marketing",
+    "categories": [
+      "marketing"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Social Media Marketing · Paid Media Marketing",
+    "industry": "Fashion Yarn",
+    "brief": "Grasim Industries Limited is the largest viscose yarn manufacturer in India (VFY) and 3rd largest globally with a rich heritage of over 60 years belonging to the Aditya Birla Group, a global conglomerate in the league of Fortune 500. The company is also the largest viscose yarn exporter in India with exports to 45 countries. They required a digital marketing partner for executing strategies on social media management, in-house shoots, voiceovers, maintaining hygiene standards, event coverage, collecting testimonials, and analysis of the same.",
+    "impact": "Instagram - 3K+ profile visits 3K+ reach; Facebook - 10K+ profile visits 5K+ reach",
+    "image": "/assets/images/portfolio/raysil.webp"
+  },
+  {
+    "title": "Concord",
+    "category": "marketing",
+    "categories": [
+      "marketing"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Social Media Marketing",
+    "industry": "Consultancy",
+    "brief": "Concord is a technology company building connected customer experiences backed by powerful AI & analytics and underpinned by secure IT foundations. They required increase in brand awareness and lead generation for the composable architecture service using Google and LinkedIn performance marketing channels.",
+    "impact": "3 Leads. Budget: $2,812.68",
+    "image": "/assets/images/portfolio/concord.webp"
+  },
+  {
+    "title": "The Home Studio",
+    "category": "marketing",
+    "categories": [
+      "marketing",
+      "technology"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Social Media Marketing · Performance Marketing",
+    "industry": "Home Décor",
+    "brief": "The Home Studio offers the most exquisite home furnishing collection using finest quality fabrics and materials which are all ecotax 100 certified and also meet all international standards and demands by fulfilling fundamental social responsibilities at large. They required branding solutions, social media handling and carry out organic & lead generation marketing and paid marketing campaigns for them across various media platforms such as Meta and Google.",
+    "impact": "Across Google and Meta; Impressions – 55,45,671+; Link Clicks – 47,929+; Total Followers - 12k+",
+    "case": "/work/home-studio/",
+    "image": "/assets/images/portfolio/the-home-studio-2.webp"
+  },
+  {
+    "title": "Gulfood",
+    "category": "marketing",
+    "categories": [
+      "marketing"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Performance Marketing",
+    "industry": "F&B",
+    "brief": "GULFOOD 2023 was one of the largest F&B events. They needed to increase registrations and ROAS for GULFOOD 2023 event in Dubai.",
+    "impact": "Across Google, Meta and LinkedIn; Impressions – 109M +; Link Clicks – 788K+; Total registrations - 35.6K; Leads - 36662",
+    "image": "/assets/images/portfolio/gulfood.webp"
+  },
+  {
+    "title": "Sun Pharmaceuticals",
+    "category": "technology",
+    "categories": [
+      "technology"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Website Development",
+    "industry": "Pharmaceutical",
+    "brief": "Sun Pharmaceutical Industries Ltd. (Sun Pharma) is the fourth largest specialty generic pharmaceutical company in the world . They required a website that would gracefully highlight the massive scale of their operation while being easy to navigate.",
+    "image": "/assets/images/portfolio/sun-pharmaceuticals.webp"
+  },
+  {
+    "title": "Procurement Australia",
+    "category": "technology",
+    "categories": [
+      "technology"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Website Maintenance",
+    "brief": "Procurement Australia has been one of Australia's leading procurement services companies. They are regarded as a leader in negotiating and facilitating contracts for members and clients with decades of experience across both the private and public sectors. They required experts to take care of Procurement Australia portal's maintenance, customization and enhancement.",
+    "case": "/work/procurement-australia/",
+    "image": "/assets/images/portfolio/procurement-australia.webp"
+  },
+  {
+    "title": "Indian Oil",
+    "category": "technology",
+    "categories": [
+      "technology"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Application Development",
+    "brief": "IndianOil is a diversified, integrated energy major with a presence in almost all the streams of oil, gas, petrochemicals and alternative energy sources. It consists of high-caliber people, state-of-the-art technologies and cutting-edge R&D. Their required a GIS-based Tracking App.",
+    "case": "/work/indian-oil-staff-tracking/",
+    "image": "/assets/images/portfolio/indian-oil.webp"
+  },
+  {
+    "title": "Neutopia Australia",
+    "category": "technology",
+    "categories": [
+      "technology"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Website Development",
+    "industry": "E-Learning Platform",
+    "brief": "They’re a group of passionate individuals from all over the world, brought together by their shared love of knowledge powered by community. They required an exclusive E-learning platform equipped with the latest features. The brief included the development of an LMS portal for the new generation with a seamless flow and high interactiveness.",
+    "image": "/assets/images/portfolio/neutopia-australia.webp"
+  },
+  {
+    "title": "Alizz Islamic Bank",
+    "category": "technology",
+    "categories": [
+      "technology"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Web Development · Mobile App Development · Back Office Dashboard · Updates and Upgrades · Bug Fixing · Multiple role models · Performance Optimization · Security Checks",
+    "industry": "Banking Application",
+    "brief": "Alizz Islamic Bank is a full-fledged Islamic bank operating in The Sultanate of Oman. Alizz Islamic Bank provides retail and corporate finance through branches, online and mobile devices. They required a cutting-edge app for the ease of their users.",
+    "case": "/work/alizz-islamic-bank/",
+    "image": "/assets/images/portfolio/banking-mobile-application.webp"
+  },
+  {
+    "title": "Hydrogen for Life",
+    "category": "technology",
+    "categories": [
+      "technology"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Application Development",
+    "brief": "The Hydrogen for Life required an app that would allow interested parties to participate in conferences and discussions about the hydrogen industry, the future of energy, the future of mobility, and the future of living.",
+    "case": "/work/bosch-hydrogen-for-life/",
+    "image": "/assets/images/portfolio/hydrogen-for-life.webp"
+  },
+  {
+    "title": "Tata Motors",
+    "category": "technology",
+    "categories": [
+      "technology"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Innovation",
+    "industry": "Automobile",
+    "brief": "TATA Motors was an official sponsor for IPL 2018, They wanted to engage visitors on Tata Motors website and dealership. For this purpose, development of an online game was required.",
+    "image": "/assets/images/portfolio/tata-nexon-super-striker-ipl-game.webp"
+  },
+  {
+    "title": "Jharkhand Academic Council, Ranchi",
+    "category": "government",
+    "categories": [
+      "government"
+    ],
+    "services": [],
+    "industries": [],
+    "audiences": [],
+    "work": "Website Development",
+    "industry": "Education",
+    "brief": "Jharkhand Academic Council, Ranchi required a website to get Registrations for the state exams.",
+    "impact": "Registration - 2,89,000+; Amount Raised – 5,78,34,930 Rupees",
+    "case": "/work/jharkhand-academic-council/",
+    "image": "/assets/images/portfolio/jharkhand-academic-council-ranchi.webp"
   }
 ]

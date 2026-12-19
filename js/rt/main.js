@@ -89,7 +89,7 @@ function initHeader() {
   if (!hd) return;
   // light or dark type at the top of the page, from the first surface under the header
   const first = document.querySelector('main > section');
-  if (first && /\bs-(ink|teal|walnut)\b/.test(first.className)) hd.classList.add('hd--dark');
+  if (first && /\bs-(ink|teal|walnut|lime)\b/.test(first.className)) hd.classList.add('hd--dark');
   let last = scrollY;
   const onScroll = () => {
     const y = scrollY;

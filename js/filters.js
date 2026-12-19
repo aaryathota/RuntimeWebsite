@@ -38,14 +38,21 @@ export async function initCards(){
         box.replaceChildren(...prepared.map(item=>{
           const node=document.importNode(tpl.content,true);
           node.querySelectorAll('[data-field]').forEach(el=>el.textContent=item[el.dataset.field]||'');
-          const link=item.links?.[scopeValue]||item.url;
-          node.querySelector('[data-link]')?.setAttribute('href',link);
+          node.querySelectorAll('[data-field]').forEach(el=>{ if(!el.textContent.trim() && el.tagName==='P') el.remove(); });
+          const link=item.links?.[scopeValue]||item.url||item.case;
+          const a=node.querySelector('[data-link]');
+          if(a && link){
+            a.setAttribute('href',link);
+            if(!item.url && item.case){ a.removeAttribute('target'); a.removeAttribute('rel'); a.querySelector('[data-visit]').innerHTML='Case study <b aria-hidden="true">&rarr;</b>'; }
+          } else if(a){ a.removeAttribute('target'); a.removeAttribute('rel'); a.querySelector('[data-visit]')?.remove(); a.classList.add('is-static'); }
+          const more=node.querySelector('[data-more]'); if(more && !item.brief && !item.impact) more.remove();
+          const cs=node.querySelector('[data-case]'); if(cs){ if(item.case && item.url) cs.setAttribute('href',item.case); else cs.remove(); }
           const img=node.querySelector('[data-image]'); if(img){if(item.image)img.src=item.image;else img.remove();}
           const ss=node.querySelector('[data-screenshot]');
           if(ss && item.url){
             ss.src=`https://s0.wordpress.com/mshots/v1/${encodeURIComponent(item.url)}?w=900`;
             ss.alt=`Screenshot of ${item.title}`;
-          } else if(ss){ ss.remove(); }
+          } else if(ss){ ss.parentElement.classList.add('no-shot'); ss.remove(); }
           return node;
         }));
         if(!list.length){

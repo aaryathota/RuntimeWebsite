@@ -160,7 +160,7 @@ function initHero(gsap, ScrollTrigger) {
     .to(subj, { boxShadow: 'none', duration: .06 }, 0)
     .fromTo(chars, { yPercent: 0, opacity: 1 }, { yPercent: (i) => -40 - (i % 3) * 25, opacity: 0, duration: .4, stagger: { each: .02, from: 'edges' }, immediateRender: false }, 0)
     .fromTo(word, { x: 0 }, { x: 0, duration: .01, immediateRender: false }, 0)
-    .to(hero, { backgroundColor: '#06201F', duration: .4 }, .1)
+    .to(hero, { backgroundColor: '#0B2A30', duration: .4 }, .1)
     .to(frames, { scale: 1.12, duration: 1 }, .2)
     .fromTo(reel, { opacity: 0 }, { opacity: 1, duration: .25, immediateRender: false }, .35)
     .fromTo(tone, { opacity: 0 }, { opacity: .6, duration: .35, immediateRender: false }, .3)
@@ -273,6 +273,8 @@ function initLatest(gsap) {
     it.addEventListener('pointerenter', () => set(i));
     it.addEventListener('focusin', () => set(i));
   });
+  // the highlight follows the pointer and returns to the first card as soon as it leaves the row
+  sec.querySelector('.lp__row')?.addEventListener('pointerleave', () => set(0));
   gsap.from(items, { y: 120, opacity: 0, duration: 1.3, ease: M.ease, stagger: .08, scrollTrigger: { trigger: sec.querySelector('.lp__row'), start: 'top 85%', once: true } });
 }
 
@@ -395,14 +397,17 @@ function initFlow(gsap, ScrollTrigger, secs) {
   secs.forEach((next, i) => {
     if (i === 0) return;
     const prev = secs[i - 1];
-    const kids = [...prev.children].filter(k => !k.classList.contains('flow-shade'));
+    // Never transform a pinned element's wrapper: any transform (even translate(0,0)) becomes the
+    // containing block for the position:fixed pin, so on reverse scroll the pin stops holding and the
+    // section looks blank. Pinned sections keep their own motion instead.
+    const kids = [...prev.children].filter(k => !k.classList.contains('flow-shade') && !k.classList.contains('pin-spacer') && !k.matches('[class$="__pin"]'));
     const shade = document.createElement('i');
     shade.className = 'flow-shade';
     shade.setAttribute('aria-hidden', 'true');
     prev.appendChild(shade);
     next.classList.add('flow-next');
     const cfg = { trigger: next, start: 'top bottom', end: 'top top', scrub: true, invalidateOnRefresh: true };
-    gsap.fromTo(kids, { y: 0 }, { y: () => innerHeight * (innerWidth < 861 ? .12 : .22), ease: 'none', immediateRender: false, scrollTrigger: cfg });
+    gsap.fromTo(kids, { y: 0 }, { y: () => innerHeight * (innerWidth < 861 ? .12 : .22), ease: 'none', immediateRender: false, scrollTrigger: { ...cfg, onLeaveBack: () => gsap.set(kids, { clearProps: 'transform' }) } });
     gsap.fromTo(shade, { opacity: 0 }, { opacity: .6, ease: 'none', immediateRender: false, scrollTrigger: cfg });
     const rad = innerWidth < 861 ? 26 : 56;
     // the shoulders revealed beside the rising section take the colour of the section it covers
