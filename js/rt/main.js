@@ -39,7 +39,6 @@ if (gsapReady()) {
     initGrade();
     initSteps();
     initTileLight();
-    initCursor();
     initSmoothScroll();
     if (!document.body.classList.contains('home')) initFlow();
   } else {
@@ -477,7 +476,8 @@ async function initSmoothScroll() {
   const { gsap, ScrollTrigger } = window;
   const lenis = new Lenis({ autoRaf: false, lerp: .12, allowNestedScroll: true, stopInertiaOnNavigate: true });
   lenis.on('scroll', ScrollTrigger.update);
-  gsap.ticker.add(time => lenis.raf(time * 1000));
+  // prioritised: Lenis moves the page before any tween writes styles, so each frame lays out once
+  gsap.ticker.add(time => lenis.raf(time * 1000), false, true);
   gsap.ticker.lagSmoothing(0);
   // the full-screen menu locks the page: pause Lenis while it is open
   let menuOpen = false;
@@ -505,7 +505,8 @@ function initCountUp() {
     const [, pre, num, suf] = m;
     const end = parseFloat(num.replace(/,/g, ''));
     const dec = (num.split('.')[1] || '').length;
-    const fmt = v => pre + v.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: num.includes(',') }) + suf;
+    const nf = new Intl.NumberFormat('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: num.includes(',') });
+    const fmt = v => pre + nf.format(v) + suf;
     const live = document.createElement('span');
     live.setAttribute('aria-hidden', 'true');
     live.textContent = fmt(0);

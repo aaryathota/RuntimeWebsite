@@ -167,7 +167,7 @@ a:hover .go b,.go:hover b{transform:rotate(-45deg);background:var(--fg);color:va
    ========================================================================== */
 .hd{--hd-fg:var(--ink);--hd-line:rgba(11,42,48,.14);position:fixed;inset:0 0 auto;z-index:90;color:var(--hd-fg);transition:transform .6s var(--ease-out),background-color .4s,color .4s,box-shadow .4s}
 .hd--dark{--hd-fg:var(--champagne);--hd-line:rgba(253,244,223,.16)}
-.hd.is-scrolled{--hd-fg:var(--champagne);--hd-line:rgba(253,244,223,.12);background:rgba(11,42,48,.8);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);box-shadow:0 1px 0 var(--hd-line)}
+.hd.is-scrolled{--hd-fg:var(--champagne);--hd-line:rgba(253,244,223,.12);background:rgba(11,42,48,.96);box-shadow:0 1px 0 var(--hd-line)}
 .hd.is-hidden{transform:translateY(-110%)}
 .hd__bar{height:var(--header-h);display:flex;align-items:center;gap:1.5rem;padding-inline:var(--gutter);max-width:none}
 .hd__logo{flex:none;display:inline-flex;align-items:center;height:42px;padding:5px 14px 5px 12px;border-radius:999px;background:var(--ink);box-shadow:inset 0 0 0 1px rgba(253,244,223,.14)}
@@ -539,8 +539,8 @@ html.is-leaving .curtain,html.pt-cover .curtain{clip-path:inset(0 0 0 0)}
 
 /* page hero subject: brand duotone + grain */
 .ph__tone,.ph__grain{position:absolute;inset:0;pointer-events:none;border-radius:inherit}
-.ph__tone{z-index:2;opacity:.15;background:linear-gradient(160deg,#218CA1 0%,#1A7486 40%,#0B2A30 90%);mix-blend-mode:color}
-.ph__tone::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 80% 20%,rgba(222,219,0,.55),transparent 70%);mix-blend-mode:soft-light}
+.ph__tone{z-index:2;opacity:.15;background:linear-gradient(160deg,rgba(33,140,161,.5) 0%,rgba(26,116,134,.45) 40%,rgba(11,42,48,.6) 90%)}
+.ph__tone::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 80% 20%,rgba(222,219,0,.12),transparent 70%)}
 .ph__grain{z-index:3;inset:0;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 @keyframes ph-grain{0%{transform:translate(0,0)}20%{transform:translate(-4%,3%)}40%{transform:translate(3%,-5%)}60%{transform:translate(-6%,-2%)}80%{transform:translate(5%,4%)}100%{transform:translate(0,0)}}
 
@@ -805,3 +805,65 @@ html.lenis,html.lenis body{height:auto}
 .portfolio-card__more p{margin-top:.6rem}
 .portfolio-card__impact{color:var(--fg)}
 .portfolio-card__case{margin:0 1.3rem 1.3rem;margin-top:auto}
+
+/* no hover hit-testing or hover restyles while the page is gliding; restored the moment scrolling stops */
+html.lenis-scrolling body{pointer-events:none}
+.ph__grain,.hero__grain{display:none!important}
+
+/* ==========================================================================
+   Density and UX laws
+   Miller: lists are chunked into rows of 2–3, so no column runs past ~4 rows.
+   Hick:   one primary action per block; duplicate actions removed in markup.
+   Fitts:  every interactive target is at least 44px tall with generous hit areas.
+   ========================================================================== */
+:root{--sec:clamp(3.5rem,2.4rem + 3.5vw,6rem)}
+.sec-head{margin-bottom:clamp(1.8rem,3.5vw,3rem)}
+
+/* numbered lists: side by side on wide screens instead of one long column */
+@media (min-width:861px){
+  .grid:not(.grid--rows):not(.grid--logos):not(.grid--4){grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(2rem,4vw,4.5rem)}
+  .grid:not(.grid--rows):not(.grid--logos):not(.grid--4):has(> :last-child:nth-child(3)),
+  .grid:not(.grid--rows):not(.grid--logos):not(.grid--4):has(> :last-child:nth-child(6)),
+  .grid:not(.grid--rows):not(.grid--logos):not(.grid--4):has(> :last-child:nth-child(9)){grid-template-columns:repeat(3,minmax(0,1fr))}
+  .grid > .box,.grid > .tile{grid-template-columns:2.4rem minmax(0,1fr);gap:.3rem 1rem;padding-block:clamp(1.1rem,1.8vw,1.6rem)}
+  .grid--4 > .box,.grid--4 > .tile{padding-block:clamp(1.1rem,1.8vw,1.6rem)}
+  .ticks{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(2rem,4vw,4.5rem)}
+}
+@media (min-width:1200px){
+  .grid:not(.grid--rows):not(.grid--logos):not(.grid--4):has(> :last-child:nth-child(5)){grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+.ticks li{font-size:clamp(1.05rem,.95rem + .5vw,1.35rem);padding:.75rem 0}
+.steps > li::before{font-size:clamp(2.6rem,1.8rem + 2.4vw,4.4rem);margin-bottom:1rem}
+.steps > li{padding-bottom:1.8rem}
+
+/* Fitts: bigger, easier targets */
+.ft__col li a{padding:.45rem 0}
+.hd__link{height:44px}
+.hd__dd a,.mn__group li a{display:inline-block;padding-block:.4rem}
+.faq summary{min-height:56px}
+.go{min-height:44px;display:inline-flex;align-items:center}
+@media (pointer:coarse){
+  .ft__col li a,.hd__dd a,.mn__group li a{padding-block:.6rem}
+  .cs-chip,.chip{min-height:44px}
+}
+
+/* portfolio grids: every project stays visible, just packed tighter (4 across on desktop, 2 on tablets and phones) */
+.portfolio-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:clamp(.8rem,1.4vw,1.2rem)}
+.portfolio-card__screen{aspect-ratio:16/9}
+.portfolio-card__browser{padding:.5rem .8rem}
+.portfolio-card__details{padding:.85rem 1rem 1rem}
+.portfolio-card__meta{flex-wrap:wrap;gap:.2rem .8rem}
+.portfolio-card__meta h3{font-size:clamp(1rem,.9rem + .35vw,1.2rem)}
+.portfolio-card__work{font-size:.86rem;margin-top:.25rem}
+.portfolio-card__more{margin:0 1rem .8rem}
+.portfolio-card__case{margin:0 1rem 1rem}
+@media (max-width:640px){
+  .portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+  .portfolio-card__browser{display:none}
+  .portfolio-card__details{padding:.65rem .7rem .8rem}
+  .portfolio-card__meta h3{font-size:.95rem}
+  .portfolio-card__visit,.portfolio-card__work{font-size:.76rem}
+  .portfolio-card__more,.portfolio-card__case{margin-inline:.7rem;font-size:.78rem}
+  .portfolio-card__industry{font-size:.76rem;margin-top:.3rem}
+  .portfolio-card__more summary,.portfolio-card__case{padding-block:.5rem;min-height:44px}
+}

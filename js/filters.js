@@ -67,6 +67,7 @@ export async function initCards(){
         }
       };
 
+
       const buttons=[...context.querySelectorAll('[data-filter]')];
       if(buttons.length){
         buttons.forEach(b=>b.addEventListener('click',()=>{

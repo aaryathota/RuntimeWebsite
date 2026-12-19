@@ -101,14 +101,19 @@ function initHero(gsap, ScrollTrigger) {
 
   // idle image cycle (wipe up, like the intro cuts)
   let k = frames.length - 1, z = frames.length, timer = null, cycling = true;
+  // only the image on top (plus the one it is wiping over) is drawn; the rest of the stack is hidden,
+  // so the browser is not repainting eight full images every frame while the hero scrolls
+  const settle = i => frames.forEach((f, j) => { f.style.visibility = j === i ? '' : 'hidden'; });
   const show = i => {
     const f = frames[i];
     f.style.zIndex = ++z;
-    gsap.fromTo(f, { clipPath: 'inset(100% 0% 0% 0%)', scale: 1.12 }, { clipPath: 'inset(0% 0% 0% 0%)', scale: 1, duration: 1.1, ease: M.easeIO });
+    f.style.visibility = '';
+    gsap.fromTo(f, { clipPath: 'inset(100% 0% 0% 0%)', scale: 1.12 }, { clipPath: 'inset(0% 0% 0% 0%)', scale: 1, duration: 1.1, ease: M.easeIO, onComplete: () => settle(i) });
     label.textContent = f.dataset.label;
     count.textContent = `${String(i + 1).padStart(2, '0')} / ${String(frames.length).padStart(2, '0')}`;
   };
   function startCycle() {
+    settle(k);
     clearInterval(timer);
     timer = setInterval(() => { if (!cycling || document.hidden) return; k = (k + 1) % frames.length; show(k); }, 3200);
   }
@@ -128,10 +133,23 @@ function initHero(gsap, ScrollTrigger) {
     hero.addEventListener('pointerleave', () => { rx(0); ry(0); wx(0); });
   }
 
-  // showreel: loads lazily, fades in over the frames once the subject has expanded
+  // showreel: fetched and decoding in idle time after the intro, so scrolling never waits on it.
+  // It plays (unseen, at opacity 0) only while the hero is on screen; the scroll then just fades it in.
   const reel = hero.querySelector('.hero__reel');
-  let reelLoaded = false;
-  const loadReel = () => { if (reelLoaded || !reel) return; reelLoaded = true; reel.src = reel.dataset.src; reel.load(); };
+  let reelLoaded = false, heroOn = true;
+  const playReel = () => { if (reel && reelLoaded && heroOn && !document.hidden) reel.play().catch(() => {}); };
+  const loadReel = () => {
+    if (reelLoaded || !reel) return;
+    reelLoaded = true;
+    reel.preload = 'auto';
+    reel.src = reel.dataset.src;
+    reel.addEventListener('canplay', playReel, { once: true });
+    reel.load();
+  };
+  if (reel) {
+    (window.requestIdleCallback || (f => setTimeout(f, 1200)))(loadReel, { timeout: 2500 });
+    document.addEventListener('visibilitychange', () => (document.hidden ? reel.pause() : playReel()));
+  }
 
   // scroll: subject expands to fill the screen, type scatters, the practice is spelled out over the frame
   gsap.set(words, { yPercent: 115 });
@@ -141,12 +159,12 @@ function initHero(gsap, ScrollTrigger) {
       trigger: hero, start: 'top top', end: '+=180%', pin: true, scrub: 1, anticipatePin: 1, invalidateOnRefresh: true,
       onUpdate(self) {
         const p = self.progress; tiltOn = p < .02; cycling = p < .02; subj.style.zIndex = p > .001 ? 8 : '';
-        if (!reel) return;
-        if (p > .15) loadReel();
-        if (p > .35) { if (reel.paused) reel.play().catch(() => {}); } else if (!reel.paused) reel.pause();
+        // once the showreel fully covers the card, the images underneath stop being drawn at all
+        subj.classList.toggle('is-reel', p > .62 && reel && reel.readyState >= 2);
+        if (p > .05) loadReel(); // in case idle time never came
       },
-      onLeave() { reel?.pause(); },
-      onEnterBack() { if (reel?.src) reel.play().catch(() => {}); }
+      onLeave() { heroOn = false; reel?.pause(); },
+      onEnterBack() { heroOn = true; playReel(); }
     }
   });
   // explicit start values (immediateRender:false) so scrolling back up always restores the full word,
@@ -161,7 +179,7 @@ function initHero(gsap, ScrollTrigger) {
     .fromTo(chars, { yPercent: 0, opacity: 1 }, { yPercent: (i) => -40 - (i % 3) * 25, opacity: 0, duration: .4, stagger: { each: .02, from: 'edges' }, immediateRender: false }, 0)
     .fromTo(word, { x: 0 }, { x: 0, duration: .01, immediateRender: false }, 0)
     .to(hero, { backgroundColor: '#0B2A30', duration: .4 }, .1)
-    .to(frames, { scale: 1.12, duration: 1 }, .2)
+    .to(frames, { scale: 1.12, duration: 1 }, .2) // only the visible frame paints
     .fromTo(reel, { opacity: 0 }, { opacity: 1, duration: .25, immediateRender: false }, .35)
     .fromTo(tone, { opacity: 0 }, { opacity: .6, duration: .35, immediateRender: false }, .3)
     .fromTo(sweep, { xPercent: -120 }, { xPercent: 120, duration: .5, ease: 'power2.inOut', immediateRender: false }, .4)
@@ -222,14 +240,17 @@ function initIndustries(gsap, ScrollTrigger) {
   };
   const first = () => items[0].offsetLeft + items[0].offsetWidth / 2 - innerWidth / 2;
   gsap.set(track, { x: () => -first() });
+  let centres = items.map(it => it.offsetLeft + it.offsetWidth / 2);
   gsap.timeline({
     scrollTrigger: {
-      trigger: sec, start: 'top top', end: () => '+=' + (dist() - first()) * .5, pin: true, scrub: .7, invalidateOnRefresh: true
+      trigger: sec, start: 'top top', end: () => '+=' + (dist() - first()) * .5, pin: true, scrub: .7, invalidateOnRefresh: true,
+      // item centres are measured once per refresh, never inside the scroll frame
+      onRefresh: () => { centres = items.map(it => it.offsetLeft + it.offsetWidth / 2); }
     },
     onUpdate() {
       const x = -gsap.getProperty(track, 'x') + innerWidth / 2;
       let best = 0, bd = 1e9;
-      items.forEach((it, j) => { const d = Math.abs(it.offsetLeft + it.offsetWidth / 2 - x); if (d < bd) { bd = d; best = j; } });
+      centres.forEach((c, j) => { const d = Math.abs(c - x); if (d < bd) { bd = d; best = j; } });
       setActive(best);
     }
   }).fromTo(track, { x: () => -first() }, { x: () => -dist(), ease: 'none' })
@@ -279,7 +300,7 @@ function initLatest(gsap) {
 }
 
 // Case studies: the binder clip snaps off, the cover swings open, then the case files fan out of the
-// folder into a revolving carousel ring around it. Scroll velocity and drag spin the ring.
+// folder into a ring that turns on its own around it.
 function initCaseFile(gsap, ScrollTrigger) {
   const sec = document.querySelector('[data-cs]');
   if (!sec) return;
@@ -289,8 +310,6 @@ function initCaseFile(gsap, ScrollTrigger) {
   const clip = sec.querySelector('[data-cs-clip]');
   const sheets = [...sec.querySelectorAll('.cs__sheet')];
   const title = sec.querySelector('.cs__title');
-  const hint = sec.querySelector('[data-cs-hint]');
-  const drag = sec.querySelector('[data-cs-drag]');
   const face = cover.querySelector('.cs__face');
   const n = sheets.length;
   const small = () => innerWidth < 861;
@@ -327,40 +346,60 @@ function initCaseFile(gsap, ScrollTrigger) {
     });
   }
 
+  // The ring turns on its own. Hovering the files, or pressing anywhere around them, eases it to a stop;
+  // while it is stopped it moves only by hand: a horizontal drag, or a sideways trackpad / shift-wheel scroll.
+  let speed = 0, down = false;
+  const BASE = .16;
   gsap.ticker.add((time, dms) => {
     if (!active) return;
     const dt = Math.min(dms, 50) / 1000;
-    spin += dt * (.16 * st.open * (hover ? .15 : 1) + vel);
-    vel *= Math.pow(.08, dt);
+    const target = hover || down ? 0 : BASE * st.open;
+    speed += (target - speed) * Math.min(1, dt * 4);
+    spin += dt * (speed + vel);
+    vel *= Math.pow(.06, dt);
     render();
   });
   render();
 
-  sheets.forEach(s => {
-    s.addEventListener('pointerenter', () => { hover = true; });
-    s.addEventListener('pointerleave', () => { hover = false; });
+  obj.addEventListener('pointerenter', () => {
+    hover = true;
+    if (st.open < .02) gsap.to(st, { lift: 1, duration: .5, ease: 'power3.out', onUpdate: render }); // lift on the closed file
   });
-  // hover lift on the closed file
-  obj.addEventListener('pointerenter', () => { if (st.open < .02) gsap.to(st, { lift: 1, duration: .5, ease: 'power3.out', onUpdate: render }); });
-  obj.addEventListener('pointerleave', () => gsap.to(st, { lift: 0, duration: .5, ease: 'power3.out', onUpdate: render }));
+  obj.addEventListener('pointerleave', () => {
+    hover = false;
+    gsap.to(st, { lift: 0, duration: .5, ease: 'power3.out', onUpdate: render });
+  });
 
-  // drag to spin once the ring has formed
-  let down = false, lx = 0, moved = 0, lastT = 0;
-  obj.addEventListener('pointerdown', e => {
-    if (st.open < .95 || e.button > 0) return;
-    down = true; moved = 0; lx = e.clientX; lastT = performance.now();
+  const ready = () => st.open > .95;
+  const k = () => 2.4 / innerWidth * Math.PI;
+  let lx = 0, moved = 0, lastT = 0;
+  pin.addEventListener('pointerdown', e => {
+    if (!ready() || e.button > 0) return;
+    down = true; moved = 0; lx = e.clientX; lastT = performance.now(); vel = 0;
+    pin.classList.add('is-dragging');
   });
   addEventListener('pointermove', e => {
     if (!down) return;
     const dx = e.clientX - lx, now = performance.now();
     lx = e.clientX; moved += Math.abs(dx);
-    const k = 2.4 / innerWidth * Math.PI;
-    spin += dx * k;
-    vel = dx * k / Math.max(.016, (now - lastT) / 1000) * .35;
+    spin += dx * k();
+    vel = dx * k() / Math.max(.016, (now - lastT) / 1000) * .3;
     lastT = now;
   });
-  addEventListener('pointerup', () => { down = false; });
+  const release = () => { if (!down) return; down = false; pin.classList.remove('is-dragging'); };
+  addEventListener('pointerup', release);
+  addEventListener('pointercancel', release);
+  // a drag is not a click on the file underneath
   obj.addEventListener('click', e => { if (moved > 6) { e.preventDefault(); e.stopPropagation(); moved = 0; } }, true);
+  // sideways scrolling turns the ring; ordinary vertical scrolling keeps moving the page
+  pin.addEventListener('wheel', e => {
+    if (!ready()) return;
+    const dx = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : (e.shiftKey ? e.deltaY : 0);
+    if (!dx) return;
+    e.preventDefault();
+    spin -= dx * k() * .6;
+    vel = 0;
+  }, { passive: false });
 
   const tl = gsap.timeline({
     defaults: { ease: 'power2.inOut' },
@@ -371,21 +410,18 @@ function initCaseFile(gsap, ScrollTrigger) {
         sec.classList.toggle('is-ring', st.open > .95);
         // the cover's printed face is only seen from the front; hide it once the cover has swung past 90°
         face.style.visibility = gsap.getProperty(cover, 'rotationY') < -90 ? 'hidden' : '';
-        if (st.open > .5) vel = Math.max(-2.4, Math.min(2.4, self.getVelocity() * .0009));
         render();
       }
     }
   });
-  tl.to(hint, { opacity: 0, y: 10, duration: .06 }, 0)
-    // 1. the binder clip snaps off
-    .to(clip, { x: () => obj.offsetWidth * .55, y: () => obj.offsetHeight * .5, rotation: 22, opacity: 0, duration: .14, ease: 'power3.in' }, .02)
+  // 1. the binder clip snaps off
+  tl.to(clip, { x: () => obj.offsetWidth * .55, y: () => obj.offsetHeight * .5, rotation: 22, opacity: 0, duration: .14, ease: 'power3.in' }, .02)
     // 2. the cover swings open
     .to(cover, { rotationY: -172, duration: .22, ease: 'power3.inOut' }, .12)
     // 3. the files fan out into the revolving ring
     .to(st, { open: 1, duration: .36, ease: 'none' }, .28)
     // 4. the headline arrives above the ring
     .fromTo(title, { opacity: 0, y: 40, scale: .92 }, { opacity: 1, y: 0, scale: 1, duration: .22, ease: 'power3.out', immediateRender: false }, .5)
-    .fromTo(drag, { opacity: 0 }, { opacity: 1, duration: .08, immediateRender: false }, .66)
     .to({}, { duration: .3 });
   // created after the pin so its range includes the pin spacing
   ScrollTrigger.create({ trigger: sec, start: 'top bottom', end: 'bottom top', onToggle: self => { active = self.isActive; } });
@@ -418,13 +454,15 @@ function initFlow(gsap, ScrollTrigger, secs) {
       }
       return '';
     };
+    let prevBg = '';
     ScrollTrigger.create({
       ...cfg,
+      onRefresh: () => { prevBg = bgOf(prev); },
+      onToggle: self => { if (self.isActive) document.body.style.backgroundColor = prevBg || (prevBg = bgOf(prev)); },
       onUpdate(self) {
         const p = self.progress;
         if (p >= 1) { next.style.clipPath = ''; return; }
         const q = 1 - p;
-        document.body.style.backgroundColor = bgOf(prev);
         next.style.clipPath = `inset(0 ${(q * 2.2).toFixed(2)}% 0 ${(q * 2.2).toFixed(2)}% round ${(q * rad).toFixed(1)}px ${(q * rad).toFixed(1)}px 0 0)`;
       },
       onLeave() { next.style.clipPath = ''; }
